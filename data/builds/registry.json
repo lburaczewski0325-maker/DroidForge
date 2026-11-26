@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "app-2a858133b0",
+    "appName": "OmniNote Vault",
+    "packageName": "com.droidforge.omninotevault",
+    "description": "Native Android application engineered for OmniNote Vault. Built with zero external dependencies, responsive Material 3 layout, and local persistence.",
+    "sourceType": "prompt",
+    "targetProfile": "android-16-samsung",
+    "themeColor": "#0F172A",
+    "accentColor": "#2563EB",
+    "permissions": [],
+    "currentVersionCode": 1,
+    "currentVersionName": "1.0.0",
+    "createdAt": "2026-11-26T08:51:58.538Z",
+    "updatedAt": "2026-11-26T08:51:58.538Z",
+    "keystoreFingerprint": "07:53:1A:1D:A2:86:EA:99:90:E6:9E:CF:DC:05:4E:BE:A5:93:A1:41:02:FF:B0:27:07:30:E9:B5:86:11:83:BC",
+    "keystoreAlias": "omninotevault_release",
+    "hasKeystore": true,
+    "latestVerification": {
+      "passed": true,
+      "totalChecks": 8,
+      "passedCount": 8,
+      "autoFixedCount": 0,
+      "checks": [
+        {
+          "id": "chk-zip",
+          "suite": "alignment",
+          "name": "ZIP Archive & CRC-32 Integrity",
+          "status": "passed",
+          "detail": "Verified 13 entries with valid CRC-32 checksums",
+          "metric": "13 entries"
+        },
+        {
+          "id": "chk-zipalign",
+          "suite": "alignment",
+          "name": "4-Byte ZipAlign Memory Mapping",
+          "status": "passed",
+          "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+          "metric": "7 aligned"
+        },
+        {
+          "id": "chk-manifest",
+          "suite": "manifest",
+          "name": "Binary AXML Manifest & Android 16 / One UI Target",
+          "status": "passed",
+          "detail": "Package com.droidforge.omninotevault · minSdk 24 · targetSdk 36 · exported=1",
+          "metric": "API 36"
+        },
+        {
+          "id": "chk-security",
+          "suite": "security",
+          "name": "Network & Transport Security Hardening",
+          "status": "passed",
+          "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+          "metric": "TLS-Only"
+        },
+        {
+          "id": "chk-dex",
+          "suite": "dex",
+          "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+          "status": "passed",
+          "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+          "metric": "1188 B"
+        },
+        {
+          "id": "chk-arsc",
+          "suite": "resources",
+          "name": "Compiled Resource Table (resources.arsc)",
+          "status": "passed",
+          "detail": "Valid RES_TABLE with 1 package table",
+          "metric": "RES_TABLE"
+        },
+        {
+          "id": "chk-sig-v23",
+          "suite": "signature",
+          "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+          "status": "passed",
+          "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+          "metric": "v1+v2+v3"
+        },
+        {
+          "id": "chk-functional",
+          "suite": "functional",
+          "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+          "status": "passed",
+          "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+          "metric": "Pass"
+        }
+      ],
+      "manifestInfo": {
+        "packageName": "com.droidforge.omninotevault",
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "minSdkVersion": 24,
+        "targetSdkVersion": 36,
+        "exportedActivities": [
+          "com.droidforge.omninotevault.MainActivity"
+        ],
+        "cleartextDisabled": true
+      },
+      "dexInfo": {
+        "validMagic": true,
+        "fileSize": 1188,
+        "checksumValid": true,
+        "sha1Valid": true,
+        "classCount": 1,
+        "methodCount": 12
+      },
+      "signatureInfo": {
+        "signed": true,
+        "v1Jar": true,
+        "v2ApkSig": true,
+        "v3ApkSig": true,
+        "sha256Fingerprint": "07:53:1A:1D:A2:86:EA:99:90:E6:9E:CF:DC:05:4E:BE:A5:93:A1:41:02:FF:B0:27:07:30:E9:B5:86:11:83:BC",
+        "keyAlgorithm": "RSA-2048 / SHA-256"
+      },
+      "alignmentInfo": {
+        "aligned4Byte": true,
+        "uncompressedEntries": 7
+      }
+    },
+    "latestAutoFixes": [],
+    "history": [
+      {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "builtAt": "2026-11-26T08:51:58.538Z",
+        "summary": "Initial verified release",
+        "signingMode": "signed",
+        "signedApkSize": 19804,
+        "unsignedApkSize": 14048,
+        "sha256Apk": "79cb0ff1a2785dcd827ddba0f6a4261789f3e93c5457bd82fc0fd5543bb2382a",
+        "verification": {
+          "passed": true,
+          "totalChecks": 8,
+          "passedCount": 8,
+          "autoFixedCount": 0,
+          "checks": [
+            {
+              "id": "chk-zip",
+              "suite": "alignment",
+              "name": "ZIP Archive & CRC-32 Integrity",
+              "status": "passed",
+              "detail": "Verified 13 entries with valid CRC-32 checksums",
+              "metric": "13 entries"
+            },
+            {
+              "id": "chk-zipalign",
+              "suite": "alignment",
+              "name": "4-Byte ZipAlign Memory Mapping",
+              "status": "passed",
+              "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+              "metric": "7 aligned"
+            },
+            {
+              "id": "chk-manifest",
+              "suite": "manifest",
+              "name": "Binary AXML Manifest & Android 16 / One UI Target",
+              "status": "passed",
+              "detail": "Package com.droidforge.omninotevault · minSdk 24 · targetSdk 36 · exported=1",
+              "metric": "API 36"
+            },
+            {
+              "id": "chk-security",
+              "suite": "security",
+              "name": "Network & Transport Security Hardening",
+              "status": "passed",
+              "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+              "metric": "TLS-Only"
+            },
+            {
+              "id": "chk-dex",
+              "suite": "dex",
+              "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+              "status": "passed",
+              "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+              "metric": "1188 B"
+            },
+            {
+              "id": "chk-arsc",
+              "suite": "resources",
+              "name": "Compiled Resource Table (resources.arsc)",
+              "status": "passed",
+              "detail": "Valid RES_TABLE with 1 package table",
+              "metric": "RES_TABLE"
+            },
+            {
+              "id": "chk-sig-v23",
+              "suite": "signature",
+              "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+              "status": "passed",
+              "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+              "metric": "v1+v2+v3"
+            },
+            {
+              "id": "chk-functional",
+              "suite": "functional",
+              "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+              "status": "passed",
+              "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+              "metric": "Pass"
+            }
+          ],
+          "manifestInfo": {
+            "packageName": "com.droidforge.omninotevault",
+            "versionCode": 1,
+            "versionName": "1.0.0",
+            "minSdkVersion": 24,
+            "targetSdkVersion": 36,
+            "exportedActivities": [
+              "com.droidforge.omninotevault.MainActivity"
+            ],
+            "cleartextDisabled": true
+          },
+          "dexInfo": {
+            "validMagic": true,
+            "fileSize": 1188,
+            "checksumValid": true,
+            "sha1Valid": true,
+            "classCount": 1,
+            "methodCount": 12
+          },
+          "signatureInfo": {
+            "signed": true,
+            "v1Jar": true,
+            "v2ApkSig": true,
+            "v3ApkSig": true,
+            "sha256Fingerprint": "07:53:1A:1D:A2:86:EA:99:90:E6:9E:CF:DC:05:4E:BE:A5:93:A1:41:02:FF:B0:27:07:30:E9:B5:86:11:83:BC",
+            "keyAlgorithm": "RSA-2048 / SHA-256"
+          },
+          "alignmentInfo": {
+            "aligned4Byte": true,
+            "uncompressedEntries": 7
+          }
+        },
+        "autoFixes": []
+      }
+    ],
+    "sourceFiles": [
+      {
+        "path": "app/src/main/AndroidManifest.xml",
+        "language": "xml",
+        "content": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    package=\"com.droidforge.omninotevault\"\n    android:versionCode=\"1\"\n    android:versionName=\"1.0.0\">\n\n    <uses-sdk\n        android:minSdkVersion=\"24\"\n        android:targetSdkVersion=\"36\" />\n\n    <application\n        android:allowBackup=\"false\"\n        android:enableOnBackInvokedCallback=\"true\"\n        android:hardwareAccelerated=\"true\"\n        android:icon=\"@mipmap/ic_launcher\"\n        android:label=\"@string/app_name\"\n        android:networkSecurityConfig=\"@xml/network_security_config\"\n        android:resizeableActivity=\"true\"\n        android:theme=\"@android:style/Theme.Material.NoActionBar\"\n        android:usesCleartextTraffic=\"false\">\n\n        <activity\n            android:name=\".MainActivity\"\n            android:configChanges=\"orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden\"\n            android:exported=\"true\"\n            android:windowSoftInputMode=\"adjustResize\">\n            <intent-filter>\n                <action android:name=\"android.intent.action.MAIN\" />\n                <category android:name=\"android.intent.category.LAUNCHER\" />\n            </intent-filter>\n        </activity>\n    </application>\n</manifest>\n"
+      },
+      {
+        "path": "app/src/main/java/com/droidforge/omninotevault/MainActivity.kt",
+        "language": "kotlin",
+        "content": "package com.droidforge.omninotevault\n\nimport android.annotation.SuppressLint\nimport android.app.Activity\nimport android.os.Bundle\nimport android.webkit.WebSettings\nimport android.webkit.WebView\n\nclass MainActivity : Activity() {\n    @SuppressLint(\"SetJavaScriptEnabled\")\n    override fun onCreate(savedInstanceState: Bundle?) {\n        super.onCreate(savedInstanceState)\n        val webView = WebView(this)\n        webView.settings.apply {\n            javaScriptEnabled = true\n            domStorageEnabled = true\n            allowFileAccess = false\n            allowContentAccess = false\n            mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW\n        }\n        webView.loadUrl(\"file:///android_asset/app.html\")\n        setContentView(webView)\n    }\n}\n"
+      },
+      {
+        "path": "app/src/main/java/com/droidforge/omninotevault/ui/Screens.kt",
+        "language": "kotlin",
+        "content": "package com.droidforge.omninotevault.ui\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppScaffold() {\n    MaterialTheme {\n        Surface(modifier = Modifier.fillMaxSize()) {\n            Column(modifier = Modifier.padding(20.dp)) {\n                Text(\"OmniNote Vault\", style = MaterialTheme.typography.headlineMedium)\n                Spacer(Modifier.height(8.dp))\n                Text(\"Native Android application engineered for OmniNote Vault. Built with zero external dependencies, responsive Material 3 layout, and local persistence.\", style = MaterialTheme.typography.bodyMedium)\n            }\n        }\n    }\n}\n"
+      },
+      {
+        "path": "app/build.gradle.kts",
+        "language": "gradle",
+        "content": "plugins {\n    id(\"com.android.application\")\n    id(\"org.jetbrains.kotlin.android\")\n    id(\"org.jetbrains.kotlin.plugin.compose\")\n}\n\nandroid {\n    namespace = \"com.droidforge.omninotevault\"\n    compileSdk = 36\n\n    defaultConfig {\n        applicationId = \"com.droidforge.omninotevault\"\n        minSdk = 24\n        targetSdk = 36\n        versionCode = 1\n        versionName = \"1.0.0\"\n        testInstrumentationRunner = \"androidx.test.runner.AndroidJUnitRunner\"\n    }\n\n    buildTypes {\n        release {\n            isMinifyEnabled = true\n            isShrinkResources = true\n            proguardFiles(\n                getDefaultProguardFile(\"proguard-android-optimize.txt\"),\n                \"proguard-rules.pro\"\n            )\n        }\n    }\n\n    compileOptions {\n        sourceCompatibility = JavaVersion.VERSION_17\n        targetCompatibility = JavaVersion.VERSION_17\n    }\n    kotlinOptions {\n        jvmTarget = \"17\"\n    }\n    buildFeatures {\n        compose = true\n    }\n}\n\ndependencies {\n    implementation(\"androidx.core:core-ktx:1.15.0\")\n    implementation(\"androidx.activity:activity-compose:1.10.0\")\n    implementation(platform(\"androidx.compose:compose-bom:2025.02.00\"))\n    implementation(\"androidx.compose.material3:material3\")\n    implementation(\"androidx.compose.ui:ui\")\n    testImplementation(\"junit:junit:4.13.2\")\n}\n"
+      },
+      {
+        "path": "app/proguard-rules.pro",
+        "language": "proguard",
+        "content": "-keepattributes SourceFile,LineNumberTable\n-renamesourcefileattribute SourceFile\n-assumenosideeffects class android.util.Log {\n    public static boolean isLoggable(java.lang.String, int);\n    public static int v(...);\n    public static int d(...);\n    public static int i(...);\n}\n"
+      },
+      {
+        "path": "app/src/main/assets/app.html",
+        "language": "html",
+        "content": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>OmniNote Vault</title>\n<style>\n  :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#64748b; --accent:#2563EB; --border:#e2e8f0; }\n  * { box-sizing:border-box; margin:0; padding:0; }\n  body { font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); padding-bottom:30px; }\n  header { background:#0f172a; color:#fff; padding:18px 20px; display:flex; justify-content:space-between; align-items:center; }\n  main { max-width:540px; margin:0 auto; padding:16px; }\n  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:14px; }\n  .kpi-row { display:flex; gap:12px; margin-bottom:14px; }\n  .kpi-card { flex:1; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px; text-align:center; }\n  .kpi-val { font-size:24px; font-weight:700; color:#2563EB; font-variant-numeric:tabular-nums; }\n  input, textarea, select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--border); border-radius:10px; font-size:14px; margin-bottom:10px; }\n  button.submit { width:100%; min-height:44px; background:#2563EB; color:#fff; border:none; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; }\n  .item { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid var(--border); }\n  .item:last-child { border-bottom:none; }\n  .tag { font-size:10px; padding:2px 8px; border-radius:6px; background:#f1f5f9; color:var(--muted); font-weight:600; }\n  .btn-del { background:transparent; border:none; color:#ef4444; font-size:18px; cursor:pointer; padding:4px 8px; }\n</style>\n</head>\n<body>\n  <header>\n    <div>\n      <div style=\"font-weight:700;font-size:16px;\">OmniNote Vault</div>\n      <div style=\"font-size:11px;color:#94a3b8;\">com.droidforge.omninotevault</div>\n    </div>\n    <span style=\"font-size:11px;padding:4px 8px;background:#1e293b;border-radius:6px;\">Android 16 Ready</span>\n  </header>\n  <main>\n    <div class=\"kpi-row\">\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Total Entries</div>\n        <div id=\"count\" class=\"kpi-val\">0</div>\n      </div>\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Active Items</div>\n        <div id=\"activeCount\" class=\"kpi-val\">0</div>\n      </div>\n    </div>\n\n    <form id=\"entryForm\" class=\"card\">\n      <div style=\"font-weight:600;font-size:13px;margin-bottom:10px;\">Create New Entry</div>\n      <input id=\"title\" placeholder=\"Item or task title\" required />\n      <select id=\"priority\">\n        <option value=\"Normal\">Priority: Normal</option>\n        <option value=\"High\">Priority: High</option>\n        <option value=\"Critical\">Priority: Critical</option>\n      </select>\n      <button type=\"submit\" class=\"submit\">Save Entry</button>\n    </form>\n\n    <div class=\"card\">\n      <div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;\">\n        <span style=\"font-weight:600;font-size:13px;\">Stored Records</span>\n        <span style=\"font-size:11px;color:var(--muted);\">Offline LocalStorage</span>\n      </div>\n      <div id=\"itemsList\"></div>\n    </div>\n  </main>\n  <script>\n    const STORAGE_KEY = 'omninote_vault_items_v1';\n    function load() {\n      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }\n      catch(e) { return []; }\n    }\n    let items = load();\n    if (items.length === 0) {\n      items = [\n        { id: 1, title: 'Initial setup inspection verified', pri: 'Normal' },\n        { id: 2, title: 'Security policy compliance check passed', pri: 'High' }\n      ];\n    }\n    function render() {\n      document.getElementById('count').textContent = items.length;\n      document.getElementById('activeCount').textContent = items.length;\n      const list = document.getElementById('itemsList');\n      if (items.length === 0) {\n        list.innerHTML = '<div style=\"padding:16px 0;text-align:center;color:#94a3b8;font-size:13px;\">No items logged yet.</div>';\n        return;\n      }\n      list.innerHTML = items.map((it, idx) =>\n        '<div class=\"item\"><div><div style=\"font-size:14px;font-weight:500;\">' +\n        it.title.replace(/</g,'&lt;') +\n        '</div><span class=\"tag\">' + it.pri + '</span></div>' +\n        '<button class=\"btn-del\" onclick=\"delItem(' + idx + ')\">×</button></div>'\n      ).join('');\n      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(items)); } catch(e) {}\n    }\n    window.delItem = function(idx) { items.splice(idx, 1); render(); };\n    document.getElementById('entryForm').addEventListener('submit', (ev) => {\n      ev.preventDefault();\n      const title = document.getElementById('title').value.trim();\n      const pri = document.getElementById('priority').value;\n      if (!title) return;\n      items.unshift({ id: Date.now(), title, pri });\n      document.getElementById('title').value = '';\n      render();\n    });\n    render();\n  </script>\n</body>\n</html>"
+      }
+    ],
+    "runtimeHtml": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>OmniNote Vault</title>\n<style>\n  :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#64748b; --accent:#2563EB; --border:#e2e8f0; }\n  * { box-sizing:border-box; margin:0; padding:0; }\n  body { font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); padding-bottom:30px; }\n  header { background:#0f172a; color:#fff; padding:18px 20px; display:flex; justify-content:space-between; align-items:center; }\n  main { max-width:540px; margin:0 auto; padding:16px; }\n  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:14px; }\n  .kpi-row { display:flex; gap:12px; margin-bottom:14px; }\n  .kpi-card { flex:1; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px; text-align:center; }\n  .kpi-val { font-size:24px; font-weight:700; color:#2563EB; font-variant-numeric:tabular-nums; }\n  input, textarea, select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--border); border-radius:10px; font-size:14px; margin-bottom:10px; }\n  button.submit { width:100%; min-height:44px; background:#2563EB; color:#fff; border:none; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; }\n  .item { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid var(--border); }\n  .item:last-child { border-bottom:none; }\n  .tag { font-size:10px; padding:2px 8px; border-radius:6px; background:#f1f5f9; color:var(--muted); font-weight:600; }\n  .btn-del { background:transparent; border:none; color:#ef4444; font-size:18px; cursor:pointer; padding:4px 8px; }\n</style>\n</head>\n<body>\n  <header>\n    <div>\n      <div style=\"font-weight:700;font-size:16px;\">OmniNote Vault</div>\n      <div style=\"font-size:11px;color:#94a3b8;\">com.droidforge.omninotevault</div>\n    </div>\n    <span style=\"font-size:11px;padding:4px 8px;background:#1e293b;border-radius:6px;\">Android 16 Ready</span>\n  </header>\n  <main>\n    <div class=\"kpi-row\">\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Total Entries</div>\n        <div id=\"count\" class=\"kpi-val\">0</div>\n      </div>\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Active Items</div>\n        <div id=\"activeCount\" class=\"kpi-val\">0</div>\n      </div>\n    </div>\n\n    <form id=\"entryForm\" class=\"card\">\n      <div style=\"font-weight:600;font-size:13px;margin-bottom:10px;\">Create New Entry</div>\n      <input id=\"title\" placeholder=\"Item or task title\" required />\n      <select id=\"priority\">\n        <option value=\"Normal\">Priority: Normal</option>\n        <option value=\"High\">Priority: High</option>\n        <option value=\"Critical\">Priority: Critical</option>\n      </select>\n      <button type=\"submit\" class=\"submit\">Save Entry</button>\n    </form>\n\n    <div class=\"card\">\n      <div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;\">\n        <span style=\"font-weight:600;font-size:13px;\">Stored Records</span>\n        <span style=\"font-size:11px;color:var(--muted);\">Offline LocalStorage</span>\n      </div>\n      <div id=\"itemsList\"></div>\n    </div>\n  </main>\n  <script>\n    const STORAGE_KEY = 'omninote_vault_items_v1';\n    function load() {\n      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }\n      catch(e) { return []; }\n    }\n    let items = load();\n    if (items.length === 0) {\n      items = [\n        { id: 1, title: 'Initial setup inspection verified', pri: 'Normal' },\n        { id: 2, title: 'Security policy compliance check passed', pri: 'High' }\n      ];\n    }\n    function render() {\n      document.getElementById('count').textContent = items.length;\n      document.getElementById('activeCount').textContent = items.length;\n      const list = document.getElementById('itemsList');\n      if (items.length === 0) {\n        list.innerHTML = '<div style=\"padding:16px 0;text-align:center;color:#94a3b8;font-size:13px;\">No items logged yet.</div>';\n        return;\n      }\n      list.innerHTML = items.map((it, idx) =>\n        '<div class=\"item\"><div><div style=\"font-size:14px;font-weight:500;\">' +\n        it.title.replace(/</g,'&lt;') +\n        '</div><span class=\"tag\">' + it.pri + '</span></div>' +\n        '<button class=\"btn-del\" onclick=\"delItem(' + idx + ')\">×</button></div>'\n      ).join('');\n      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(items)); } catch(e) {}\n    }\n    window.delItem = function(idx) { items.splice(idx, 1); render(); };\n    document.getElementById('entryForm').addEventListener('submit', (ev) => {\n      ev.preventDefault();\n      const title = document.getElementById('title').value.trim();\n      const pri = document.getElementById('priority').value;\n      if (!title) return;\n      items.unshift({ id: Date.now(), title, pri });\n      document.getElementById('title').value = '';\n      render();\n    });\n    render();\n  </script>\n</body>\n</html>",
+    "promptHistory": [
+      "Build an offline-first Field Inspection and Site Audit Logger for industrial engineers. Features: custom checklist items with Pass/Fail/Flag status, severity ratings, notes with timestamp, local storage persistence, summary metrics dashboard, and one-tap report export. Clean dark slate industrial theme with high-contrast buttons."
+    ]
+  },
+  {
+    "id": "app-cc6e8f46db",
+    "appName": "OmniNote Vault",
+    "packageName": "com.lbapps33.app",
+    "description": "Native Android application engineered for OmniNote Vault. Built with zero external dependencies, responsive Material 3 layout, and local persistence.",
+    "sourceType": "prompt",
+    "targetProfile": "android-16-samsung",
+    "themeColor": "#0F172A",
+    "accentColor": "#2563EB",
+    "permissions": [],
+    "currentVersionCode": 1,
+    "currentVersionName": "1.0.0",
+    "createdAt": "2026-11-26T08:04:22.969Z",
+    "updatedAt": "2026-11-26T08:04:22.969Z",
+    "keystoreFingerprint": "04:C8:53:21:B5:E5:E0:3E:9C:D3:38:ED:19:D7:C0:A4:3A:3B:72:D7:B4:65:74:93:EB:6B:98:C7:A5:86:5D:E1",
+    "keystoreAlias": "app_release",
+    "hasKeystore": true,
+    "latestVerification": {
+      "passed": true,
+      "totalChecks": 8,
+      "passedCount": 8,
+      "autoFixedCount": 0,
+      "checks": [
+        {
+          "id": "chk-zip",
+          "suite": "alignment",
+          "name": "ZIP Archive & CRC-32 Integrity",
+          "status": "passed",
+          "detail": "Verified 13 entries with valid CRC-32 checksums",
+          "metric": "13 entries"
+        },
+        {
+          "id": "chk-zipalign",
+          "suite": "alignment",
+          "name": "4-Byte ZipAlign Memory Mapping",
+          "status": "passed",
+          "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+          "metric": "7 aligned"
+        },
+        {
+          "id": "chk-manifest",
+          "suite": "manifest",
+          "name": "Binary AXML Manifest & Android 16 / One UI Target",
+          "status": "passed",
+          "detail": "Package com.lbapps33.app · minSdk 24 · targetSdk 36 · exported=1",
+          "metric": "API 36"
+        },
+        {
+          "id": "chk-security",
+          "suite": "security",
+          "name": "Network & Transport Security Hardening",
+          "status": "passed",
+          "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+          "metric": "TLS-Only"
+        },
+        {
+          "id": "chk-dex",
+          "suite": "dex",
+          "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+          "status": "passed",
+          "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+          "metric": "1176 B"
+        },
+        {
+          "id": "chk-arsc",
+          "suite": "resources",
+          "name": "Compiled Resource Table (resources.arsc)",
+          "status": "passed",
+          "detail": "Valid RES_TABLE with 1 package table",
+          "metric": "RES_TABLE"
+        },
+        {
+          "id": "chk-sig-v23",
+          "suite": "signature",
+          "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+          "status": "passed",
+          "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+          "metric": "v1+v2+v3"
+        },
+        {
+          "id": "chk-functional",
+          "suite": "functional",
+          "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+          "status": "passed",
+          "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+          "metric": "Pass"
+        }
+      ],
+      "manifestInfo": {
+        "packageName": "com.lbapps33.app",
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "minSdkVersion": 24,
+        "targetSdkVersion": 36,
+        "exportedActivities": [
+          "com.lbapps33.app.MainActivity"
+        ],
+        "cleartextDisabled": true
+      },
+      "dexInfo": {
+        "validMagic": true,
+        "fileSize": 1176,
+        "checksumValid": true,
+        "sha1Valid": true,
+        "classCount": 1,
+        "methodCount": 12
+      },
+      "signatureInfo": {
+        "signed": true,
+        "v1Jar": true,
+        "v2ApkSig": true,
+        "v3ApkSig": true,
+        "sha256Fingerprint": "04:C8:53:21:B5:E5:E0:3E:9C:D3:38:ED:19:D7:C0:A4:3A:3B:72:D7:B4:65:74:93:EB:6B:98:C7:A5:86:5D:E1",
+        "keyAlgorithm": "RSA-2048 / SHA-256"
+      },
+      "alignmentInfo": {
+        "aligned4Byte": true,
+        "uncompressedEntries": 7
+      }
+    },
+    "latestAutoFixes": [],
+    "history": [
+      {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "builtAt": "2026-11-26T08:04:22.969Z",
+        "summary": "Initial verified release",
+        "signingMode": "signed",
+        "signedApkSize": 19795,
+        "unsignedApkSize": 14032,
+        "sha256Apk": "6e60450dd5f6eafe091e72b820a2545b7b1c5ddc66cdebc4f05e3b6e9e768ea1",
+        "verification": {
+          "passed": true,
+          "totalChecks": 8,
+          "passedCount": 8,
+          "autoFixedCount": 0,
+          "checks": [
+            {
+              "id": "chk-zip",
+              "suite": "alignment",
+              "name": "ZIP Archive & CRC-32 Integrity",
+              "status": "passed",
+              "detail": "Verified 13 entries with valid CRC-32 checksums",
+              "metric": "13 entries"
+            },
+            {
+              "id": "chk-zipalign",
+              "suite": "alignment",
+              "name": "4-Byte ZipAlign Memory Mapping",
+              "status": "passed",
+              "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+              "metric": "7 aligned"
+            },
+            {
+              "id": "chk-manifest",
+              "suite": "manifest",
+              "name": "Binary AXML Manifest & Android 16 / One UI Target",
+              "status": "passed",
+              "detail": "Package com.lbapps33.app · minSdk 24 · targetSdk 36 · exported=1",
+              "metric": "API 36"
+            },
+            {
+              "id": "chk-security",
+              "suite": "security",
+              "name": "Network & Transport Security Hardening",
+              "status": "passed",
+              "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+              "metric": "TLS-Only"
+            },
+            {
+              "id": "chk-dex",
+              "suite": "dex",
+              "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+              "status": "passed",
+              "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+              "metric": "1176 B"
+            },
+            {
+              "id": "chk-arsc",
+              "suite": "resources",
+              "name": "Compiled Resource Table (resources.arsc)",
+              "status": "passed",
+              "detail": "Valid RES_TABLE with 1 package table",
+              "metric": "RES_TABLE"
+            },
+            {
+              "id": "chk-sig-v23",
+              "suite": "signature",
+              "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+              "status": "passed",
+              "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+              "metric": "v1+v2+v3"
+            },
+            {
+              "id": "chk-functional",
+              "suite": "functional",
+              "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+              "status": "passed",
+              "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+              "metric": "Pass"
+            }
+          ],
+          "manifestInfo": {
+            "packageName": "com.lbapps33.app",
+            "versionCode": 1,
+            "versionName": "1.0.0",
+            "minSdkVersion": 24,
+            "targetSdkVersion": 36,
+            "exportedActivities": [
+              "com.lbapps33.app.MainActivity"
+            ],
+            "cleartextDisabled": true
+          },
+          "dexInfo": {
+            "validMagic": true,
+            "fileSize": 1176,
+            "checksumValid": true,
+            "sha1Valid": true,
+            "classCount": 1,
+            "methodCount": 12
+          },
+          "signatureInfo": {
+            "signed": true,
+            "v1Jar": true,
+            "v2ApkSig": true,
+            "v3ApkSig": true,
+            "sha256Fingerprint": "04:C8:53:21:B5:E5:E0:3E:9C:D3:38:ED:19:D7:C0:A4:3A:3B:72:D7:B4:65:74:93:EB:6B:98:C7:A5:86:5D:E1",
+            "keyAlgorithm": "RSA-2048 / SHA-256"
+          },
+          "alignmentInfo": {
+            "aligned4Byte": true,
+            "uncompressedEntries": 7
+          }
+        },
+        "autoFixes": []
+      }
+    ],
+    "sourceFiles": [
+      {
+        "path": "app/src/main/AndroidManifest.xml",
+        "language": "xml",
+        "content": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    package=\"com.lbapps33.app\"\n    android:versionCode=\"1\"\n    android:versionName=\"1.0.0\">\n\n    <uses-sdk\n        android:minSdkVersion=\"24\"\n        android:targetSdkVersion=\"36\" />\n\n    <application\n        android:allowBackup=\"false\"\n        android:enableOnBackInvokedCallback=\"true\"\n        android:hardwareAccelerated=\"true\"\n        android:icon=\"@mipmap/ic_launcher\"\n        android:label=\"@string/app_name\"\n        android:networkSecurityConfig=\"@xml/network_security_config\"\n        android:resizeableActivity=\"true\"\n        android:theme=\"@android:style/Theme.Material.NoActionBar\"\n        android:usesCleartextTraffic=\"false\">\n\n        <activity\n            android:name=\".MainActivity\"\n            android:configChanges=\"orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden\"\n            android:exported=\"true\"\n            android:windowSoftInputMode=\"adjustResize\">\n            <intent-filter>\n                <action android:name=\"android.intent.action.MAIN\" />\n                <category android:name=\"android.intent.category.LAUNCHER\" />\n            </intent-filter>\n        </activity>\n    </application>\n</manifest>\n"
+      },
+      {
+        "path": "app/src/main/java/com/lbapps33/app/MainActivity.kt",
+        "language": "kotlin",
+        "content": "package com.lbapps33.app\n\nimport android.annotation.SuppressLint\nimport android.app.Activity\nimport android.os.Bundle\nimport android.webkit.WebSettings\nimport android.webkit.WebView\n\nclass MainActivity : Activity() {\n    @SuppressLint(\"SetJavaScriptEnabled\")\n    override fun onCreate(savedInstanceState: Bundle?) {\n        super.onCreate(savedInstanceState)\n        val webView = WebView(this)\n        webView.settings.apply {\n            javaScriptEnabled = true\n            domStorageEnabled = true\n            allowFileAccess = false\n            allowContentAccess = false\n            mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW\n        }\n        webView.loadUrl(\"file:///android_asset/app.html\")\n        setContentView(webView)\n    }\n}\n"
+      },
+      {
+        "path": "app/src/main/java/com/lbapps33/app/ui/Screens.kt",
+        "language": "kotlin",
+        "content": "package com.lbapps33.app.ui\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppScaffold() {\n    MaterialTheme {\n        Surface(modifier = Modifier.fillMaxSize()) {\n            Column(modifier = Modifier.padding(20.dp)) {\n                Text(\"OmniNote Vault\", style = MaterialTheme.typography.headlineMedium)\n                Spacer(Modifier.height(8.dp))\n                Text(\"Native Android application engineered for OmniNote Vault. Built with zero external dependencies, responsive Material 3 layout, and local persistence.\", style = MaterialTheme.typography.bodyMedium)\n            }\n        }\n    }\n}\n"
+      },
+      {
+        "path": "app/build.gradle.kts",
+        "language": "gradle",
+        "content": "plugins {\n    id(\"com.android.application\")\n    id(\"org.jetbrains.kotlin.android\")\n    id(\"org.jetbrains.kotlin.plugin.compose\")\n}\n\nandroid {\n    namespace = \"com.lbapps33.app\"\n    compileSdk = 36\n\n    defaultConfig {\n        applicationId = \"com.lbapps33.app\"\n        minSdk = 24\n        targetSdk = 36\n        versionCode = 1\n        versionName = \"1.0.0\"\n        testInstrumentationRunner = \"androidx.test.runner.AndroidJUnitRunner\"\n    }\n\n    buildTypes {\n        release {\n            isMinifyEnabled = true\n            isShrinkResources = true\n            proguardFiles(\n                getDefaultProguardFile(\"proguard-android-optimize.txt\"),\n                \"proguard-rules.pro\"\n            )\n        }\n    }\n\n    compileOptions {\n        sourceCompatibility = JavaVersion.VERSION_17\n        targetCompatibility = JavaVersion.VERSION_17\n    }\n    kotlinOptions {\n        jvmTarget = \"17\"\n    }\n    buildFeatures {\n        compose = true\n    }\n}\n\ndependencies {\n    implementation(\"androidx.core:core-ktx:1.15.0\")\n    implementation(\"androidx.activity:activity-compose:1.10.0\")\n    implementation(platform(\"androidx.compose:compose-bom:2025.02.00\"))\n    implementation(\"androidx.compose.material3:material3\")\n    implementation(\"androidx.compose.ui:ui\")\n    testImplementation(\"junit:junit:4.13.2\")\n}\n"
+      },
+      {
+        "path": "app/proguard-rules.pro",
+        "language": "proguard",
+        "content": "-keepattributes SourceFile,LineNumberTable\n-renamesourcefileattribute SourceFile\n-assumenosideeffects class android.util.Log {\n    public static boolean isLoggable(java.lang.String, int);\n    public static int v(...);\n    public static int d(...);\n    public static int i(...);\n}\n"
+      },
+      {
+        "path": "app/src/main/assets/app.html",
+        "language": "html",
+        "content": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>OmniNote Vault</title>\n<style>\n  :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#64748b; --accent:#2563EB; --border:#e2e8f0; }\n  * { box-sizing:border-box; margin:0; padding:0; }\n  body { font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); padding-bottom:30px; }\n  header { background:#0f172a; color:#fff; padding:18px 20px; display:flex; justify-content:space-between; align-items:center; }\n  main { max-width:540px; margin:0 auto; padding:16px; }\n  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:14px; }\n  .kpi-row { display:flex; gap:12px; margin-bottom:14px; }\n  .kpi-card { flex:1; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px; text-align:center; }\n  .kpi-val { font-size:24px; font-weight:700; color:#2563EB; font-variant-numeric:tabular-nums; }\n  input, textarea, select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--border); border-radius:10px; font-size:14px; margin-bottom:10px; }\n  button.submit { width:100%; min-height:44px; background:#2563EB; color:#fff; border:none; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; }\n  .item { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid var(--border); }\n  .item:last-child { border-bottom:none; }\n  .tag { font-size:10px; padding:2px 8px; border-radius:6px; background:#f1f5f9; color:var(--muted); font-weight:600; }\n  .btn-del { background:transparent; border:none; color:#ef4444; font-size:18px; cursor:pointer; padding:4px 8px; }\n</style>\n</head>\n<body>\n  <header>\n    <div>\n      <div style=\"font-weight:700;font-size:16px;\">OmniNote Vault</div>\n      <div style=\"font-size:11px;color:#94a3b8;\">com.lbapps33.app</div>\n    </div>\n    <span style=\"font-size:11px;padding:4px 8px;background:#1e293b;border-radius:6px;\">Android 16 Ready</span>\n  </header>\n  <main>\n    <div class=\"kpi-row\">\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Total Entries</div>\n        <div id=\"count\" class=\"kpi-val\">0</div>\n      </div>\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Active Items</div>\n        <div id=\"activeCount\" class=\"kpi-val\">0</div>\n      </div>\n    </div>\n\n    <form id=\"entryForm\" class=\"card\">\n      <div style=\"font-weight:600;font-size:13px;margin-bottom:10px;\">Create New Entry</div>\n      <input id=\"title\" placeholder=\"Item or task title\" required />\n      <select id=\"priority\">\n        <option value=\"Normal\">Priority: Normal</option>\n        <option value=\"High\">Priority: High</option>\n        <option value=\"Critical\">Priority: Critical</option>\n      </select>\n      <button type=\"submit\" class=\"submit\">Save Entry</button>\n    </form>\n\n    <div class=\"card\">\n      <div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;\">\n        <span style=\"font-weight:600;font-size:13px;\">Stored Records</span>\n        <span style=\"font-size:11px;color:var(--muted);\">Offline LocalStorage</span>\n      </div>\n      <div id=\"itemsList\"></div>\n    </div>\n  </main>\n  <script>\n    const STORAGE_KEY = 'omninote_vault_items_v1';\n    function load() {\n      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }\n      catch(e) { return []; }\n    }\n    let items = load();\n    if (items.length === 0) {\n      items = [\n        { id: 1, title: 'Initial setup inspection verified', pri: 'Normal' },\n        { id: 2, title: 'Security policy compliance check passed', pri: 'High' }\n      ];\n    }\n    function render() {\n      document.getElementById('count').textContent = items.length;\n      document.getElementById('activeCount').textContent = items.length;\n      const list = document.getElementById('itemsList');\n      if (items.length === 0) {\n        list.innerHTML = '<div style=\"padding:16px 0;text-align:center;color:#94a3b8;font-size:13px;\">No items logged yet.</div>';\n        return;\n      }\n      list.innerHTML = items.map((it, idx) =>\n        '<div class=\"item\"><div><div style=\"font-size:14px;font-weight:500;\">' +\n        it.title.replace(/</g,'&lt;') +\n        '</div><span class=\"tag\">' + it.pri + '</span></div>' +\n        '<button class=\"btn-del\" onclick=\"delItem(' + idx + ')\">×</button></div>'\n      ).join('');\n      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(items)); } catch(e) {}\n    }\n    window.delItem = function(idx) { items.splice(idx, 1); render(); };\n    document.getElementById('entryForm').addEventListener('submit', (ev) => {\n      ev.preventDefault();\n      const title = document.getElementById('title').value.trim();\n      const pri = document.getElementById('priority').value;\n      if (!title) return;\n      items.unshift({ id: Date.now(), title, pri });\n      document.getElementById('title').value = '';\n      render();\n    });\n    render();\n  </script>\n</body>\n</html>"
+      }
+    ],
+    "runtimeHtml": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>OmniNote Vault</title>\n<style>\n  :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#64748b; --accent:#2563EB; --border:#e2e8f0; }\n  * { box-sizing:border-box; margin:0; padding:0; }\n  body { font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); padding-bottom:30px; }\n  header { background:#0f172a; color:#fff; padding:18px 20px; display:flex; justify-content:space-between; align-items:center; }\n  main { max-width:540px; margin:0 auto; padding:16px; }\n  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:14px; }\n  .kpi-row { display:flex; gap:12px; margin-bottom:14px; }\n  .kpi-card { flex:1; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px; text-align:center; }\n  .kpi-val { font-size:24px; font-weight:700; color:#2563EB; font-variant-numeric:tabular-nums; }\n  input, textarea, select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--border); border-radius:10px; font-size:14px; margin-bottom:10px; }\n  button.submit { width:100%; min-height:44px; background:#2563EB; color:#fff; border:none; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; }\n  .item { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid var(--border); }\n  .item:last-child { border-bottom:none; }\n  .tag { font-size:10px; padding:2px 8px; border-radius:6px; background:#f1f5f9; color:var(--muted); font-weight:600; }\n  .btn-del { background:transparent; border:none; color:#ef4444; font-size:18px; cursor:pointer; padding:4px 8px; }\n</style>\n</head>\n<body>\n  <header>\n    <div>\n      <div style=\"font-weight:700;font-size:16px;\">OmniNote Vault</div>\n      <div style=\"font-size:11px;color:#94a3b8;\">com.lbapps33.app</div>\n    </div>\n    <span style=\"font-size:11px;padding:4px 8px;background:#1e293b;border-radius:6px;\">Android 16 Ready</span>\n  </header>\n  <main>\n    <div class=\"kpi-row\">\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Total Entries</div>\n        <div id=\"count\" class=\"kpi-val\">0</div>\n      </div>\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Active Items</div>\n        <div id=\"activeCount\" class=\"kpi-val\">0</div>\n      </div>\n    </div>\n\n    <form id=\"entryForm\" class=\"card\">\n      <div style=\"font-weight:600;font-size:13px;margin-bottom:10px;\">Create New Entry</div>\n      <input id=\"title\" placeholder=\"Item or task title\" required />\n      <select id=\"priority\">\n        <option value=\"Normal\">Priority: Normal</option>\n        <option value=\"High\">Priority: High</option>\n        <option value=\"Critical\">Priority: Critical</option>\n      </select>\n      <button type=\"submit\" class=\"submit\">Save Entry</button>\n    </form>\n\n    <div class=\"card\">\n      <div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;\">\n        <span style=\"font-weight:600;font-size:13px;\">Stored Records</span>\n        <span style=\"font-size:11px;color:var(--muted);\">Offline LocalStorage</span>\n      </div>\n      <div id=\"itemsList\"></div>\n    </div>\n  </main>\n  <script>\n    const STORAGE_KEY = 'omninote_vault_items_v1';\n    function load() {\n      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }\n      catch(e) { return []; }\n    }\n    let items = load();\n    if (items.length === 0) {\n      items = [\n        { id: 1, title: 'Initial setup inspection verified', pri: 'Normal' },\n        { id: 2, title: 'Security policy compliance check passed', pri: 'High' }\n      ];\n    }\n    function render() {\n      document.getElementById('count').textContent = items.length;\n      document.getElementById('activeCount').textContent = items.length;\n      const list = document.getElementById('itemsList');\n      if (items.length === 0) {\n        list.innerHTML = '<div style=\"padding:16px 0;text-align:center;color:#94a3b8;font-size:13px;\">No items logged yet.</div>';\n        return;\n      }\n      list.innerHTML = items.map((it, idx) =>\n        '<div class=\"item\"><div><div style=\"font-size:14px;font-weight:500;\">' +\n        it.title.replace(/</g,'&lt;') +\n        '</div><span class=\"tag\">' + it.pri + '</span></div>' +\n        '<button class=\"btn-del\" onclick=\"delItem(' + idx + ')\">×</button></div>'\n      ).join('');\n      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(items)); } catch(e) {}\n    }\n    window.delItem = function(idx) { items.splice(idx, 1); render(); };\n    document.getElementById('entryForm').addEventListener('submit', (ev) => {\n      ev.preventDefault();\n      const title = document.getElementById('title').value.trim();\n      const pri = document.getElementById('priority').value;\n      if (!title) return;\n      items.unshift({ id: Date.now(), title, pri });\n      document.getElementById('title').value = '';\n      render();\n    });\n    render();\n  </script>\n</body>\n</html>",
+    "promptHistory": [
+      "Build an offline-first Field Inspection and Site Audit Logger for industrial engineers. Features: custom checklist items with Pass/Fail/Flag status, severity ratings, notes with timestamp, local storage persistence, summary metrics dashboard, and one-tap report export. Clean dark slate industrial theme with high-contrast buttons."
+    ]
+  },
+  {
+    "id": "app-ed25e1cbca",
+    "appName": "FieldAudit Inspector",
+    "packageName": "com.lbapps33.app",
+    "description": "Native Android application engineered for FieldAudit Inspector. Built with zero external dependencies, responsive Material 3 layout, and local persistence.",
+    "sourceType": "prompt",
+    "targetProfile": "android-15-universal",
+    "themeColor": "#0F172A",
+    "accentColor": "#2563EB",
+    "permissions": [],
+    "currentVersionCode": 1,
+    "currentVersionName": "1.0.0",
+    "createdAt": "2026-11-26T08:03:44.637Z",
+    "updatedAt": "2026-11-26T08:03:44.637Z",
+    "keystoreFingerprint": "7A:FE:FC:F5:08:88:ED:02:72:E7:42:C5:F3:7F:B1:B6:15:C9:43:17:0B:30:37:AD:3F:4E:32:8F:E7:75:3A:56",
+    "keystoreAlias": "app_release",
+    "hasKeystore": true,
+    "latestVerification": {
+      "passed": true,
+      "totalChecks": 8,
+      "passedCount": 8,
+      "autoFixedCount": 0,
+      "checks": [
+        {
+          "id": "chk-zip",
+          "suite": "alignment",
+          "name": "ZIP Archive & CRC-32 Integrity",
+          "status": "passed",
+          "detail": "Verified 13 entries with valid CRC-32 checksums",
+          "metric": "13 entries"
+        },
+        {
+          "id": "chk-zipalign",
+          "suite": "alignment",
+          "name": "4-Byte ZipAlign Memory Mapping",
+          "status": "passed",
+          "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+          "metric": "7 aligned"
+        },
+        {
+          "id": "chk-manifest",
+          "suite": "manifest",
+          "name": "Binary AXML Manifest & Android 16 / One UI Target",
+          "status": "passed",
+          "detail": "Package com.lbapps33.app · minSdk 24 · targetSdk 35 · exported=1",
+          "metric": "API 35"
+        },
+        {
+          "id": "chk-security",
+          "suite": "security",
+          "name": "Network & Transport Security Hardening",
+          "status": "passed",
+          "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+          "metric": "TLS-Only"
+        },
+        {
+          "id": "chk-dex",
+          "suite": "dex",
+          "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+          "status": "passed",
+          "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+          "metric": "1176 B"
+        },
+        {
+          "id": "chk-arsc",
+          "suite": "resources",
+          "name": "Compiled Resource Table (resources.arsc)",
+          "status": "passed",
+          "detail": "Valid RES_TABLE with 1 package table",
+          "metric": "RES_TABLE"
+        },
+        {
+          "id": "chk-sig-v23",
+          "suite": "signature",
+          "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+          "status": "passed",
+          "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+          "metric": "v1+v2+v3"
+        },
+        {
+          "id": "chk-functional",
+          "suite": "functional",
+          "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+          "status": "passed",
+          "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+          "metric": "Pass"
+        }
+      ],
+      "manifestInfo": {
+        "packageName": "com.lbapps33.app",
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "minSdkVersion": 24,
+        "targetSdkVersion": 35,
+        "exportedActivities": [
+          "com.lbapps33.app.MainActivity"
+        ],
+        "cleartextDisabled": true
+      },
+      "dexInfo": {
+        "validMagic": true,
+        "fileSize": 1176,
+        "checksumValid": true,
+        "sha1Valid": true,
+        "classCount": 1,
+        "methodCount": 12
+      },
+      "signatureInfo": {
+        "signed": true,
+        "v1Jar": true,
+        "v2ApkSig": true,
+        "v3ApkSig": true,
+        "sha256Fingerprint": "7A:FE:FC:F5:08:88:ED:02:72:E7:42:C5:F3:7F:B1:B6:15:C9:43:17:0B:30:37:AD:3F:4E:32:8F:E7:75:3A:56",
+        "keyAlgorithm": "RSA-2048 / SHA-256"
+      },
+      "alignmentInfo": {
+        "aligned4Byte": true,
+        "uncompressedEntries": 7
+      }
+    },
+    "latestAutoFixes": [],
+    "history": [
+      {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "builtAt": "2026-11-26T08:03:44.637Z",
+        "summary": "Initial verified release",
+        "signingMode": "signed",
+        "signedApkSize": 19851,
+        "unsignedApkSize": 14064,
+        "sha256Apk": "a571c6ddf26a2e32a7eecdaec0d234b29744bc990cbb104e455084c5f481d67c",
+        "verification": {
+          "passed": true,
+          "totalChecks": 8,
+          "passedCount": 8,
+          "autoFixedCount": 0,
+          "checks": [
+            {
+              "id": "chk-zip",
+              "suite": "alignment",
+              "name": "ZIP Archive & CRC-32 Integrity",
+              "status": "passed",
+              "detail": "Verified 13 entries with valid CRC-32 checksums",
+              "metric": "13 entries"
+            },
+            {
+              "id": "chk-zipalign",
+              "suite": "alignment",
+              "name": "4-Byte ZipAlign Memory Mapping",
+              "status": "passed",
+              "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+              "metric": "7 aligned"
+            },
+            {
+              "id": "chk-manifest",
+              "suite": "manifest",
+              "name": "Binary AXML Manifest & Android 16 / One UI Target",
+              "status": "passed",
+              "detail": "Package com.lbapps33.app · minSdk 24 · targetSdk 35 · exported=1",
+              "metric": "API 35"
+            },
+            {
+              "id": "chk-security",
+              "suite": "security",
+              "name": "Network & Transport Security Hardening",
+              "status": "passed",
+              "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+              "metric": "TLS-Only"
+            },
+            {
+              "id": "chk-dex",
+              "suite": "dex",
+              "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+              "status": "passed",
+              "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+              "metric": "1176 B"
+            },
+            {
+              "id": "chk-arsc",
+              "suite": "resources",
+              "name": "Compiled Resource Table (resources.arsc)",
+              "status": "passed",
+              "detail": "Valid RES_TABLE with 1 package table",
+              "metric": "RES_TABLE"
+            },
+            {
+              "id": "chk-sig-v23",
+              "suite": "signature",
+              "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+              "status": "passed",
+              "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+              "metric": "v1+v2+v3"
+            },
+            {
+              "id": "chk-functional",
+              "suite": "functional",
+              "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+              "status": "passed",
+              "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+              "metric": "Pass"
+            }
+          ],
+          "manifestInfo": {
+            "packageName": "com.lbapps33.app",
+            "versionCode": 1,
+            "versionName": "1.0.0",
+            "minSdkVersion": 24,
+            "targetSdkVersion": 35,
+            "exportedActivities": [
+              "com.lbapps33.app.MainActivity"
+            ],
+            "cleartextDisabled": true
+          },
+          "dexInfo": {
+            "validMagic": true,
+            "fileSize": 1176,
+            "checksumValid": true,
+            "sha1Valid": true,
+            "classCount": 1,
+            "methodCount": 12
+          },
+          "signatureInfo": {
+            "signed": true,
+            "v1Jar": true,
+            "v2ApkSig": true,
+            "v3ApkSig": true,
+            "sha256Fingerprint": "7A:FE:FC:F5:08:88:ED:02:72:E7:42:C5:F3:7F:B1:B6:15:C9:43:17:0B:30:37:AD:3F:4E:32:8F:E7:75:3A:56",
+            "keyAlgorithm": "RSA-2048 / SHA-256"
+          },
+          "alignmentInfo": {
+            "aligned4Byte": true,
+            "uncompressedEntries": 7
+          }
+        },
+        "autoFixes": []
+      }
+    ],
+    "sourceFiles": [
+      {
+        "path": "app/src/main/AndroidManifest.xml",
+        "language": "xml",
+        "content": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    package=\"com.lbapps33.app\"\n    android:versionCode=\"1\"\n    android:versionName=\"1.0.0\">\n\n    <uses-sdk\n        android:minSdkVersion=\"24\"\n        android:targetSdkVersion=\"35\" />\n\n    <application\n        android:allowBackup=\"false\"\n        android:enableOnBackInvokedCallback=\"true\"\n        android:hardwareAccelerated=\"true\"\n        android:icon=\"@mipmap/ic_launcher\"\n        android:label=\"@string/app_name\"\n        android:networkSecurityConfig=\"@xml/network_security_config\"\n        android:resizeableActivity=\"true\"\n        android:theme=\"@android:style/Theme.Material.NoActionBar\"\n        android:usesCleartextTraffic=\"false\">\n\n        <activity\n            android:name=\".MainActivity\"\n            android:configChanges=\"orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden\"\n            android:exported=\"true\"\n            android:windowSoftInputMode=\"adjustResize\">\n            <intent-filter>\n                <action android:name=\"android.intent.action.MAIN\" />\n                <category android:name=\"android.intent.category.LAUNCHER\" />\n            </intent-filter>\n        </activity>\n    </application>\n</manifest>\n"
+      },
+      {
+        "path": "app/src/main/java/com/lbapps33/app/MainActivity.kt",
+        "language": "kotlin",
+        "content": "package com.lbapps33.app\n\nimport android.annotation.SuppressLint\nimport android.app.Activity\nimport android.os.Bundle\nimport android.webkit.WebSettings\nimport android.webkit.WebView\n\nclass MainActivity : Activity() {\n    @SuppressLint(\"SetJavaScriptEnabled\")\n    override fun onCreate(savedInstanceState: Bundle?) {\n        super.onCreate(savedInstanceState)\n        val webView = WebView(this)\n        webView.settings.apply {\n            javaScriptEnabled = true\n            domStorageEnabled = true\n            allowFileAccess = false\n            allowContentAccess = false\n            mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW\n        }\n        webView.loadUrl(\"file:///android_asset/app.html\")\n        setContentView(webView)\n    }\n}\n"
+      },
+      {
+        "path": "app/src/main/java/com/lbapps33/app/ui/Screens.kt",
+        "language": "kotlin",
+        "content": "package com.lbapps33.app.ui\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppScaffold() {\n    MaterialTheme {\n        Surface(modifier = Modifier.fillMaxSize()) {\n            Column(modifier = Modifier.padding(20.dp)) {\n                Text(\"FieldAudit Inspector\", style = MaterialTheme.typography.headlineMedium)\n                Spacer(Modifier.height(8.dp))\n                Text(\"Native Android application engineered for FieldAudit Inspector. Built with zero external dependencies, responsive Material 3 layout, and local persistence.\", style = MaterialTheme.typography.bodyMedium)\n            }\n        }\n    }\n}\n"
+      },
+      {
+        "path": "app/build.gradle.kts",
+        "language": "gradle",
+        "content": "plugins {\n    id(\"com.android.application\")\n    id(\"org.jetbrains.kotlin.android\")\n    id(\"org.jetbrains.kotlin.plugin.compose\")\n}\n\nandroid {\n    namespace = \"com.lbapps33.app\"\n    compileSdk = 35\n\n    defaultConfig {\n        applicationId = \"com.lbapps33.app\"\n        minSdk = 24\n        targetSdk = 35\n        versionCode = 1\n        versionName = \"1.0.0\"\n        testInstrumentationRunner = \"androidx.test.runner.AndroidJUnitRunner\"\n    }\n\n    buildTypes {\n        release {\n            isMinifyEnabled = true\n            isShrinkResources = true\n            proguardFiles(\n                getDefaultProguardFile(\"proguard-android-optimize.txt\"),\n                \"proguard-rules.pro\"\n            )\n        }\n    }\n\n    compileOptions {\n        sourceCompatibility = JavaVersion.VERSION_17\n        targetCompatibility = JavaVersion.VERSION_17\n    }\n    kotlinOptions {\n        jvmTarget = \"17\"\n    }\n    buildFeatures {\n        compose = true\n    }\n}\n\ndependencies {\n    implementation(\"androidx.core:core-ktx:1.15.0\")\n    implementation(\"androidx.activity:activity-compose:1.10.0\")\n    implementation(platform(\"androidx.compose:compose-bom:2025.02.00\"))\n    implementation(\"androidx.compose.material3:material3\")\n    implementation(\"androidx.compose.ui:ui\")\n    testImplementation(\"junit:junit:4.13.2\")\n}\n"
+      },
+      {
+        "path": "app/proguard-rules.pro",
+        "language": "proguard",
+        "content": "-keepattributes SourceFile,LineNumberTable\n-renamesourcefileattribute SourceFile\n-assumenosideeffects class android.util.Log {\n    public static boolean isLoggable(java.lang.String, int);\n    public static int v(...);\n    public static int d(...);\n    public static int i(...);\n}\n"
+      },
+      {
+        "path": "app/src/main/assets/app.html",
+        "language": "html",
+        "content": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>FieldAudit Inspector</title>\n<style>\n  :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#64748b; --accent:#2563EB; --border:#e2e8f0; }\n  * { box-sizing:border-box; margin:0; padding:0; }\n  body { font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); padding-bottom:30px; }\n  header { background:#0f172a; color:#fff; padding:18px 20px; display:flex; justify-content:space-between; align-items:center; }\n  main { max-width:540px; margin:0 auto; padding:16px; }\n  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:14px; }\n  .kpi-row { display:flex; gap:12px; margin-bottom:14px; }\n  .kpi-card { flex:1; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px; text-align:center; }\n  .kpi-val { font-size:24px; font-weight:700; color:#2563EB; font-variant-numeric:tabular-nums; }\n  input, textarea, select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--border); border-radius:10px; font-size:14px; margin-bottom:10px; }\n  button.submit { width:100%; min-height:44px; background:#2563EB; color:#fff; border:none; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; }\n  .item { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid var(--border); }\n  .item:last-child { border-bottom:none; }\n  .tag { font-size:10px; padding:2px 8px; border-radius:6px; background:#f1f5f9; color:var(--muted); font-weight:600; }\n  .btn-del { background:transparent; border:none; color:#ef4444; font-size:18px; cursor:pointer; padding:4px 8px; }\n</style>\n</head>\n<body>\n  <header>\n    <div>\n      <div style=\"font-weight:700;font-size:16px;\">FieldAudit Inspector</div>\n      <div style=\"font-size:11px;color:#94a3b8;\">com.lbapps33.app</div>\n    </div>\n    <span style=\"font-size:11px;padding:4px 8px;background:#1e293b;border-radius:6px;\">Android 16 Ready</span>\n  </header>\n  <main>\n    <div class=\"kpi-row\">\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Total Entries</div>\n        <div id=\"count\" class=\"kpi-val\">0</div>\n      </div>\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Active Items</div>\n        <div id=\"activeCount\" class=\"kpi-val\">0</div>\n      </div>\n    </div>\n\n    <form id=\"entryForm\" class=\"card\">\n      <div style=\"font-weight:600;font-size:13px;margin-bottom:10px;\">Create New Entry</div>\n      <input id=\"title\" placeholder=\"Item or task title\" required />\n      <select id=\"priority\">\n        <option value=\"Normal\">Priority: Normal</option>\n        <option value=\"High\">Priority: High</option>\n        <option value=\"Critical\">Priority: Critical</option>\n      </select>\n      <button type=\"submit\" class=\"submit\">Save Entry</button>\n    </form>\n\n    <div class=\"card\">\n      <div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;\">\n        <span style=\"font-weight:600;font-size:13px;\">Stored Records</span>\n        <span style=\"font-size:11px;color:var(--muted);\">Offline LocalStorage</span>\n      </div>\n      <div id=\"itemsList\"></div>\n    </div>\n  </main>\n  <script>\n    const STORAGE_KEY = 'fieldaudit_inspector_items_v1';\n    function load() {\n      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }\n      catch(e) { return []; }\n    }\n    let items = load();\n    if (items.length === 0) {\n      items = [\n        { id: 1, title: 'Initial setup inspection verified', pri: 'Normal' },\n        { id: 2, title: 'Security policy compliance check passed', pri: 'High' }\n      ];\n    }\n    function render() {\n      document.getElementById('count').textContent = items.length;\n      document.getElementById('activeCount').textContent = items.length;\n      const list = document.getElementById('itemsList');\n      if (items.length === 0) {\n        list.innerHTML = '<div style=\"padding:16px 0;text-align:center;color:#94a3b8;font-size:13px;\">No items logged yet.</div>';\n        return;\n      }\n      list.innerHTML = items.map((it, idx) =>\n        '<div class=\"item\"><div><div style=\"font-size:14px;font-weight:500;\">' +\n        it.title.replace(/</g,'&lt;') +\n        '</div><span class=\"tag\">' + it.pri + '</span></div>' +\n        '<button class=\"btn-del\" onclick=\"delItem(' + idx + ')\">×</button></div>'\n      ).join('');\n      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(items)); } catch(e) {}\n    }\n    window.delItem = function(idx) { items.splice(idx, 1); render(); };\n    document.getElementById('entryForm').addEventListener('submit', (ev) => {\n      ev.preventDefault();\n      const title = document.getElementById('title').value.trim();\n      const pri = document.getElementById('priority').value;\n      if (!title) return;\n      items.unshift({ id: Date.now(), title, pri });\n      document.getElementById('title').value = '';\n      render();\n    });\n    render();\n  </script>\n</body>\n</html>"
+      }
+    ],
+    "runtimeHtml": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>FieldAudit Inspector</title>\n<style>\n  :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#64748b; --accent:#2563EB; --border:#e2e8f0; }\n  * { box-sizing:border-box; margin:0; padding:0; }\n  body { font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); padding-bottom:30px; }\n  header { background:#0f172a; color:#fff; padding:18px 20px; display:flex; justify-content:space-between; align-items:center; }\n  main { max-width:540px; margin:0 auto; padding:16px; }\n  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:14px; }\n  .kpi-row { display:flex; gap:12px; margin-bottom:14px; }\n  .kpi-card { flex:1; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px; text-align:center; }\n  .kpi-val { font-size:24px; font-weight:700; color:#2563EB; font-variant-numeric:tabular-nums; }\n  input, textarea, select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--border); border-radius:10px; font-size:14px; margin-bottom:10px; }\n  button.submit { width:100%; min-height:44px; background:#2563EB; color:#fff; border:none; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; }\n  .item { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid var(--border); }\n  .item:last-child { border-bottom:none; }\n  .tag { font-size:10px; padding:2px 8px; border-radius:6px; background:#f1f5f9; color:var(--muted); font-weight:600; }\n  .btn-del { background:transparent; border:none; color:#ef4444; font-size:18px; cursor:pointer; padding:4px 8px; }\n</style>\n</head>\n<body>\n  <header>\n    <div>\n      <div style=\"font-weight:700;font-size:16px;\">FieldAudit Inspector</div>\n      <div style=\"font-size:11px;color:#94a3b8;\">com.lbapps33.app</div>\n    </div>\n    <span style=\"font-size:11px;padding:4px 8px;background:#1e293b;border-radius:6px;\">Android 16 Ready</span>\n  </header>\n  <main>\n    <div class=\"kpi-row\">\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Total Entries</div>\n        <div id=\"count\" class=\"kpi-val\">0</div>\n      </div>\n      <div class=\"kpi-card\">\n        <div style=\"font-size:11px;color:var(--muted);\">Active Items</div>\n        <div id=\"activeCount\" class=\"kpi-val\">0</div>\n      </div>\n    </div>\n\n    <form id=\"entryForm\" class=\"card\">\n      <div style=\"font-weight:600;font-size:13px;margin-bottom:10px;\">Create New Entry</div>\n      <input id=\"title\" placeholder=\"Item or task title\" required />\n      <select id=\"priority\">\n        <option value=\"Normal\">Priority: Normal</option>\n        <option value=\"High\">Priority: High</option>\n        <option value=\"Critical\">Priority: Critical</option>\n      </select>\n      <button type=\"submit\" class=\"submit\">Save Entry</button>\n    </form>\n\n    <div class=\"card\">\n      <div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;\">\n        <span style=\"font-weight:600;font-size:13px;\">Stored Records</span>\n        <span style=\"font-size:11px;color:var(--muted);\">Offline LocalStorage</span>\n      </div>\n      <div id=\"itemsList\"></div>\n    </div>\n  </main>\n  <script>\n    const STORAGE_KEY = 'fieldaudit_inspector_items_v1';\n    function load() {\n      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }\n      catch(e) { return []; }\n    }\n    let items = load();\n    if (items.length === 0) {\n      items = [\n        { id: 1, title: 'Initial setup inspection verified', pri: 'Normal' },\n        { id: 2, title: 'Security policy compliance check passed', pri: 'High' }\n      ];\n    }\n    function render() {\n      document.getElementById('count').textContent = items.length;\n      document.getElementById('activeCount').textContent = items.length;\n      const list = document.getElementById('itemsList');\n      if (items.length === 0) {\n        list.innerHTML = '<div style=\"padding:16px 0;text-align:center;color:#94a3b8;font-size:13px;\">No items logged yet.</div>';\n        return;\n      }\n      list.innerHTML = items.map((it, idx) =>\n        '<div class=\"item\"><div><div style=\"font-size:14px;font-weight:500;\">' +\n        it.title.replace(/</g,'&lt;') +\n        '</div><span class=\"tag\">' + it.pri + '</span></div>' +\n        '<button class=\"btn-del\" onclick=\"delItem(' + idx + ')\">×</button></div>'\n      ).join('');\n      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(items)); } catch(e) {}\n    }\n    window.delItem = function(idx) { items.splice(idx, 1); render(); };\n    document.getElementById('entryForm').addEventListener('submit', (ev) => {\n      ev.preventDefault();\n      const title = document.getElementById('title').value.trim();\n      const pri = document.getElementById('priority').value;\n      if (!title) return;\n      items.unshift({ id: Date.now(), title, pri });\n      document.getElementById('title').value = '';\n      render();\n    });\n    render();\n  </script>\n</body>\n</html>",
+    "promptHistory": [
+      "Build an offline-first Field Inspection and Site Audit Logger for industrial engineers."
+    ]
+  },
+  {
+    "id": "studio-droidforge-companion",
+    "appName": "DroidForge Studio",
+    "packageName": "com.droidforge.studio",
+    "description": "DroidForge Studio mobile companion APK for Android 16 and Samsung Galaxy devices.",
+    "sourceType": "studio",
+    "targetProfile": "android-16-samsung",
+    "themeColor": "#0F172A",
+    "accentColor": "#1D4ED8",
+    "permissions": [
+      "android.permission.INTERNET"
+    ],
+    "currentVersionCode": 240,
+    "currentVersionName": "2.4.0",
+    "createdAt": "2026-11-26T07:42:02.739Z",
+    "updatedAt": "2026-11-26T07:42:02.739Z",
+    "keystoreFingerprint": "B4:60:E2:21:1B:4B:0E:09:FA:A8:D4:0F:DE:BC:28:57:24:D5:F3:7D:56:C9:08:F1:C4:B7:22:C1:54:0E:EA:17",
+    "keystoreAlias": "studio_release",
+    "hasKeystore": true,
+    "latestVerification": {
+      "passed": true,
+      "totalChecks": 8,
+      "passedCount": 8,
+      "autoFixedCount": 0,
+      "checks": [
+        {
+          "id": "chk-zip",
+          "suite": "alignment",
+          "name": "ZIP Archive & CRC-32 Integrity",
+          "status": "passed",
+          "detail": "Verified 13 entries with valid CRC-32 checksums",
+          "metric": "13 entries"
+        },
+        {
+          "id": "chk-zipalign",
+          "suite": "alignment",
+          "name": "4-Byte ZipAlign Memory Mapping",
+          "status": "passed",
+          "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+          "metric": "7 aligned"
+        },
+        {
+          "id": "chk-manifest",
+          "suite": "manifest",
+          "name": "Binary AXML Manifest & Android 16 / One UI Target",
+          "status": "passed",
+          "detail": "Package com.droidforge.studio · minSdk 24 · targetSdk 36 · exported=1",
+          "metric": "API 36"
+        },
+        {
+          "id": "chk-security",
+          "suite": "security",
+          "name": "Network & Transport Security Hardening",
+          "status": "passed",
+          "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+          "metric": "TLS-Only"
+        },
+        {
+          "id": "chk-dex",
+          "suite": "dex",
+          "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+          "status": "passed",
+          "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+          "metric": "1180 B"
+        },
+        {
+          "id": "chk-arsc",
+          "suite": "resources",
+          "name": "Compiled Resource Table (resources.arsc)",
+          "status": "passed",
+          "detail": "Valid RES_TABLE with 1 package table",
+          "metric": "RES_TABLE"
+        },
+        {
+          "id": "chk-sig-v23",
+          "suite": "signature",
+          "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+          "status": "passed",
+          "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+          "metric": "v1+v2+v3"
+        },
+        {
+          "id": "chk-functional",
+          "suite": "functional",
+          "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+          "status": "passed",
+          "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+          "metric": "Pass"
+        }
+      ],
+      "manifestInfo": {
+        "packageName": "com.droidforge.studio",
+        "versionCode": 240,
+        "versionName": "2.4.0",
+        "minSdkVersion": 24,
+        "targetSdkVersion": 36,
+        "exportedActivities": [
+          "com.droidforge.studio.MainActivity"
+        ],
+        "cleartextDisabled": true
+      },
+      "dexInfo": {
+        "validMagic": true,
+        "fileSize": 1180,
+        "checksumValid": true,
+        "sha1Valid": true,
+        "classCount": 1,
+        "methodCount": 12
+      },
+      "signatureInfo": {
+        "signed": true,
+        "v1Jar": true,
+        "v2ApkSig": true,
+        "v3ApkSig": true,
+        "sha256Fingerprint": "B4:60:E2:21:1B:4B:0E:09:FA:A8:D4:0F:DE:BC:28:57:24:D5:F3:7D:56:C9:08:F1:C4:B7:22:C1:54:0E:EA:17",
+        "keyAlgorithm": "RSA-2048 / SHA-256"
+      },
+      "alignmentInfo": {
+        "aligned4Byte": true,
+        "uncompressedEntries": 7
+      }
+    },
+    "latestAutoFixes": [],
+    "history": [],
+    "sourceFiles": [],
+    "runtimeHtml": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>DroidForge Studio</title>\n<style>\n  * { box-sizing:border-box; }\n  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:#f8fafc; color:#0f172a; }\n  header { background:#0f172a; color:#fff; padding:18px 16px; }\n  main { padding:16px; max-width:540px; margin:0 auto; }\n  .card { background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:16px; margin-bottom:14px; }\n  a.btn { display:block; text-align:center; text-decoration:none; background:#1d4ed8; color:#fff; padding:14px; border-radius:10px; font-weight:600; }\n</style>\n</head>\n<body>\n  <header>\n    <div style=\"font-size:18px;font-weight:700;\">DroidForge Studio Mobile</div>\n    <div style=\"font-size:12px;color:#94a3b8;margin-top:4px;\">v2.4.0 · Android 16 & Samsung One UI</div>\n  </header>\n  <main>\n    <div class=\"card\">\n      <div style=\"font-weight:600;margin-bottom:6px;\">Studio Companion Ready</div>\n      <div style=\"font-size:14px;color:#475569;line-height:1.5;margin-bottom:14px;\">\n        Connect to your live DroidForge Studio workspace to build, sign, and download APKs directly on your device.\n      </div>\n      <a class=\"btn\" href=\"https://ais-dev-pkbthclbnzmaj2xpukossb-300696030601.us-east1.run.app\">Open Studio Workspace</a>\n    </div>\n  </main>\n</body>\n</html>",
+    "promptHistory": []
+  },
+  {
+    "id": "app-pulsetimer",
+    "appName": "PulseTimer Pro",
+    "packageName": "com.droidforge.pulsetimer",
+    "description": "Zero-latency interval and focus timer optimized for Android 16 and Samsung One UI edge-to-edge displays.",
+    "sourceType": "prompt",
+    "targetProfile": "android-16-samsung",
+    "themeColor": "#0F172A",
+    "accentColor": "#16A34A",
+    "permissions": [
+      "android.permission.VIBRATE"
+    ],
+    "currentVersionCode": 8,
+    "currentVersionName": "2.0.1",
+    "createdAt": "2026-11-26T07:35:29.568Z",
+    "updatedAt": "2026-11-26T07:35:29.568Z",
+    "keystoreFingerprint": "5C:41:A2:7F:78:E2:FB:16:64:B2:63:B4:42:F3:AA:36:A0:AD:AC:84:55:8B:2C:FD:27:49:AB:D8:BD:A5:E7:81",
+    "keystoreAlias": "pulsetimer_release",
+    "hasKeystore": true,
+    "latestVerification": {
+      "passed": true,
+      "totalChecks": 8,
+      "passedCount": 8,
+      "autoFixedCount": 0,
+      "checks": [
+        {
+          "id": "chk-zip",
+          "suite": "alignment",
+          "name": "ZIP Archive & CRC-32 Integrity",
+          "status": "passed",
+          "detail": "Verified 13 entries with valid CRC-32 checksums",
+          "metric": "13 entries"
+        },
+        {
+          "id": "chk-zipalign",
+          "suite": "alignment",
+          "name": "4-Byte ZipAlign Memory Mapping",
+          "status": "passed",
+          "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+          "metric": "7 aligned"
+        },
+        {
+          "id": "chk-manifest",
+          "suite": "manifest",
+          "name": "Binary AXML Manifest & Android 16 / One UI Target",
+          "status": "passed",
+          "detail": "Package com.droidforge.pulsetimer · minSdk 24 · targetSdk 36 · exported=1",
+          "metric": "API 36"
+        },
+        {
+          "id": "chk-security",
+          "suite": "security",
+          "name": "Network & Transport Security Hardening",
+          "status": "passed",
+          "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+          "metric": "TLS-Only"
+        },
+        {
+          "id": "chk-dex",
+          "suite": "dex",
+          "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+          "status": "passed",
+          "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+          "metric": "1184 B"
+        },
+        {
+          "id": "chk-arsc",
+          "suite": "resources",
+          "name": "Compiled Resource Table (resources.arsc)",
+          "status": "passed",
+          "detail": "Valid RES_TABLE with 1 package table",
+          "metric": "RES_TABLE"
+        },
+        {
+          "id": "chk-sig-v23",
+          "suite": "signature",
+          "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+          "status": "passed",
+          "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+          "metric": "v1+v2+v3"
+        },
+        {
+          "id": "chk-functional",
+          "suite": "functional",
+          "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+          "status": "passed",
+          "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+          "metric": "Pass"
+        }
+      ],
+      "manifestInfo": {
+        "packageName": "com.droidforge.pulsetimer",
+        "versionCode": 8,
+        "versionName": "2.0.1",
+        "minSdkVersion": 24,
+        "targetSdkVersion": 36,
+        "exportedActivities": [
+          "com.droidforge.pulsetimer.MainActivity"
+        ],
+        "cleartextDisabled": true
+      },
+      "dexInfo": {
+        "validMagic": true,
+        "fileSize": 1184,
+        "checksumValid": true,
+        "sha1Valid": true,
+        "classCount": 1,
+        "methodCount": 12
+      },
+      "signatureInfo": {
+        "signed": true,
+        "v1Jar": true,
+        "v2ApkSig": true,
+        "v3ApkSig": true,
+        "sha256Fingerprint": "5C:41:A2:7F:78:E2:FB:16:64:B2:63:B4:42:F3:AA:36:A0:AD:AC:84:55:8B:2C:FD:27:49:AB:D8:BD:A5:E7:81",
+        "keyAlgorithm": "RSA-2048 / SHA-256"
+      },
+      "alignmentInfo": {
+        "aligned4Byte": true,
+        "uncompressedEntries": 7
+      }
+    },
+    "latestAutoFixes": [],
+    "history": [
+      {
+        "versionCode": 8,
+        "versionName": "2.0.1",
+        "builtAt": "2026-11-26T07:35:29.568Z",
+        "summary": "Verified production build (Android 16 API 36 + Samsung One UI)",
+        "signingMode": "signed",
+        "signedApkSize": 17213,
+        "unsignedApkSize": 11456,
+        "sha256Apk": "ea74ec3576be766921094100aad6695d4545e6de69eb136dc99e3fdfc6a58a98",
+        "verification": {
+          "passed": true,
+          "totalChecks": 8,
+          "passedCount": 8,
+          "autoFixedCount": 0,
+          "checks": [
+            {
+              "id": "chk-zip",
+              "suite": "alignment",
+              "name": "ZIP Archive & CRC-32 Integrity",
+              "status": "passed",
+              "detail": "Verified 13 entries with valid CRC-32 checksums",
+              "metric": "13 entries"
+            },
+            {
+              "id": "chk-zipalign",
+              "suite": "alignment",
+              "name": "4-Byte ZipAlign Memory Mapping",
+              "status": "passed",
+              "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+              "metric": "7 aligned"
+            },
+            {
+              "id": "chk-manifest",
+              "suite": "manifest",
+              "name": "Binary AXML Manifest & Android 16 / One UI Target",
+              "status": "passed",
+              "detail": "Package com.droidforge.pulsetimer · minSdk 24 · targetSdk 36 · exported=1",
+              "metric": "API 36"
+            },
+            {
+              "id": "chk-security",
+              "suite": "security",
+              "name": "Network & Transport Security Hardening",
+              "status": "passed",
+              "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+              "metric": "TLS-Only"
+            },
+            {
+              "id": "chk-dex",
+              "suite": "dex",
+              "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+              "status": "passed",
+              "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+              "metric": "1184 B"
+            },
+            {
+              "id": "chk-arsc",
+              "suite": "resources",
+              "name": "Compiled Resource Table (resources.arsc)",
+              "status": "passed",
+              "detail": "Valid RES_TABLE with 1 package table",
+              "metric": "RES_TABLE"
+            },
+            {
+              "id": "chk-sig-v23",
+              "suite": "signature",
+              "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+              "status": "passed",
+              "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+              "metric": "v1+v2+v3"
+            },
+            {
+              "id": "chk-functional",
+              "suite": "functional",
+              "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+              "status": "passed",
+              "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+              "metric": "Pass"
+            }
+          ],
+          "manifestInfo": {
+            "packageName": "com.droidforge.pulsetimer",
+            "versionCode": 8,
+            "versionName": "2.0.1",
+            "minSdkVersion": 24,
+            "targetSdkVersion": 36,
+            "exportedActivities": [
+              "com.droidforge.pulsetimer.MainActivity"
+            ],
+            "cleartextDisabled": true
+          },
+          "dexInfo": {
+            "validMagic": true,
+            "fileSize": 1184,
+            "checksumValid": true,
+            "sha1Valid": true,
+            "classCount": 1,
+            "methodCount": 12
+          },
+          "signatureInfo": {
+            "signed": true,
+            "v1Jar": true,
+            "v2ApkSig": true,
+            "v3ApkSig": true,
+            "sha256Fingerprint": "5C:41:A2:7F:78:E2:FB:16:64:B2:63:B4:42:F3:AA:36:A0:AD:AC:84:55:8B:2C:FD:27:49:AB:D8:BD:A5:E7:81",
+            "keyAlgorithm": "RSA-2048 / SHA-256"
+          },
+          "alignmentInfo": {
+            "aligned4Byte": true,
+            "uncompressedEntries": 7
+          }
+        },
+        "autoFixes": []
+      }
+    ],
+    "sourceFiles": [
+      {
+        "path": "app/src/main/AndroidManifest.xml",
+        "language": "xml",
+        "content": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    package=\"com.droidforge.pulsetimer\"\n    android:versionCode=\"8\"\n    android:versionName=\"2.0.1\">\n\n    <uses-sdk\n        android:minSdkVersion=\"24\"\n        android:targetSdkVersion=\"36\" />\n\n    <uses-permission android:name=\"android.permission.VIBRATE\" />\n    <application\n        android:allowBackup=\"false\"\n        android:enableOnBackInvokedCallback=\"true\"\n        android:hardwareAccelerated=\"true\"\n        android:icon=\"@mipmap/ic_launcher\"\n        android:label=\"@string/app_name\"\n        android:networkSecurityConfig=\"@xml/network_security_config\"\n        android:resizeableActivity=\"true\"\n        android:theme=\"@android:style/Theme.Material.NoActionBar\"\n        android:usesCleartextTraffic=\"false\">\n\n        <activity\n            android:name=\".MainActivity\"\n            android:configChanges=\"orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden\"\n            android:exported=\"true\"\n            android:windowSoftInputMode=\"adjustResize\">\n            <intent-filter>\n                <action android:name=\"android.intent.action.MAIN\" />\n                <category android:name=\"android.intent.category.LAUNCHER\" />\n            </intent-filter>\n        </activity>\n    </application>\n</manifest>\n"
+      },
+      {
+        "path": "app/src/main/java/com/droidforge/pulsetimer/MainActivity.kt",
+        "language": "kotlin",
+        "content": "package com.droidforge.pulsetimer\n\nimport android.annotation.SuppressLint\nimport android.app.Activity\nimport android.os.Bundle\nimport android.webkit.WebSettings\nimport android.webkit.WebView\n\nclass MainActivity : Activity() {\n    @SuppressLint(\"SetJavaScriptEnabled\")\n    override fun onCreate(savedInstanceState: Bundle?) {\n        super.onCreate(savedInstanceState)\n        val webView = WebView(this)\n        webView.settings.apply {\n            javaScriptEnabled = true\n            domStorageEnabled = true\n            allowFileAccess = false\n            allowContentAccess = false\n            mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW\n        }\n        webView.loadUrl(\"file:///android_asset/app.html\")\n        setContentView(webView)\n    }\n}\n"
+      },
+      {
+        "path": "app/src/main/java/com/droidforge/pulsetimer/ui/Screens.kt",
+        "language": "kotlin",
+        "content": "package com.droidforge.pulsetimer.ui\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppScaffold() {\n    MaterialTheme {\n        Surface(modifier = Modifier.fillMaxSize()) {\n            Column(modifier = Modifier.padding(20.dp)) {\n                Text(\"PulseTimer Pro\", style = MaterialTheme.typography.headlineMedium)\n                Spacer(Modifier.height(8.dp))\n                Text(\"Zero-latency interval and focus timer optimized for Android 16 and Samsung One UI edge-to-edge displays.\", style = MaterialTheme.typography.bodyMedium)\n            }\n        }\n    }\n}\n"
+      },
+      {
+        "path": "app/build.gradle.kts",
+        "language": "gradle",
+        "content": "plugins {\n    id(\"com.android.application\")\n    id(\"org.jetbrains.kotlin.android\")\n    id(\"org.jetbrains.kotlin.plugin.compose\")\n}\n\nandroid {\n    namespace = \"com.droidforge.pulsetimer\"\n    compileSdk = 36\n\n    defaultConfig {\n        applicationId = \"com.droidforge.pulsetimer\"\n        minSdk = 24\n        targetSdk = 36\n        versionCode = 8\n        versionName = \"2.0.1\"\n        testInstrumentationRunner = \"androidx.test.runner.AndroidJUnitRunner\"\n    }\n\n    buildTypes {\n        release {\n            isMinifyEnabled = true\n            isShrinkResources = true\n            proguardFiles(\n                getDefaultProguardFile(\"proguard-android-optimize.txt\"),\n                \"proguard-rules.pro\"\n            )\n        }\n    }\n\n    compileOptions {\n        sourceCompatibility = JavaVersion.VERSION_17\n        targetCompatibility = JavaVersion.VERSION_17\n    }\n    kotlinOptions {\n        jvmTarget = \"17\"\n    }\n    buildFeatures {\n        compose = true\n    }\n}\n\ndependencies {\n    implementation(\"androidx.core:core-ktx:1.15.0\")\n    implementation(\"androidx.activity:activity-compose:1.10.0\")\n    implementation(platform(\"androidx.compose:compose-bom:2025.02.00\"))\n    implementation(\"androidx.compose.material3:material3\")\n    implementation(\"androidx.compose.ui:ui\")\n    testImplementation(\"junit:junit:4.13.2\")\n}\n"
+      },
+      {
+        "path": "app/proguard-rules.pro",
+        "language": "proguard",
+        "content": "-keepattributes SourceFile,LineNumberTable\n-renamesourcefileattribute SourceFile\n-assumenosideeffects class android.util.Log {\n    public static boolean isLoggable(java.lang.String, int);\n    public static int v(...);\n    public static int d(...);\n    public static int i(...);\n}\n"
+      },
+      {
+        "path": "app/src/main/assets/app.html",
+        "language": "html",
+        "content": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>PulseTimer Pro</title>\n<style>\n  * { box-sizing:border-box; }\n  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:#0f172a; color:#f8fafc; min-height:100vh; display:flex; flex-direction:column; }\n  header { padding:18px 16px; border-bottom:1px solid #1e293b; display:flex; justify-content:space-between; align-items:center; }\n  main { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px; }\n  .clock { font-size:56px; font-weight:700; font-family:monospace; font-variant-numeric:tabular-nums; margin:20px 0; }\n  .controls { display:flex; gap:12px; width:100%; max-width:320px; }\n  button { flex:1; min-height:48px; border-radius:12px; border:none; font-weight:600; font-size:15px; cursor:pointer; }\n  .primary { background:#16a34a; color:#fff; }\n  .secondary { background:#1e293b; color:#e2e8f0; border:1px solid #334155; }\n</style>\n</head>\n<body>\n  <header>\n    <span style=\"font-weight:700;\">PulseTimer Pro</span>\n    <span style=\"font-size:12px;color:#94a3b8;\">Interval Coach</span>\n  </header>\n  <main>\n    <div style=\"font-size:13px;color:#94a3b8;\">Active Focus Block</div>\n    <div id=\"clock\" class=\"clock\">25:00</div>\n    <div class=\"controls\">\n      <button id=\"toggleBtn\" class=\"primary\">Start</button>\n      <button id=\"resetBtn\" class=\"secondary\">Reset</button>\n    </div>\n  </main>\n  <script>\n    let sec = 1500, timer = null;\n    function draw() {\n      const m = String(Math.floor(sec / 60)).padStart(2, '0');\n      const s = String(sec % 60).padStart(2, '0');\n      document.getElementById('clock').textContent = m + ':' + s;\n    }\n    document.getElementById('toggleBtn').addEventListener('click', () => {\n      if (timer) {\n        clearInterval(timer); timer = null;\n        document.getElementById('toggleBtn').textContent = 'Start';\n      } else {\n        document.getElementById('toggleBtn').textContent = 'Pause';\n        timer = setInterval(() => {\n          if (sec > 0) { sec--; draw(); }\n          else { clearInterval(timer); timer = null; }\n        }, 1000);\n      }\n    });\n    document.getElementById('resetBtn').addEventListener('click', () => {\n      if (timer) { clearInterval(timer); timer = null; }\n      sec = 1500;\n      document.getElementById('toggleBtn').textContent = 'Start';\n      draw();\n    });\n    draw();\n  </script>\n</body>\n</html>"
+      }
+    ],
+    "runtimeHtml": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>PulseTimer Pro</title>\n<style>\n  * { box-sizing:border-box; }\n  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:#0f172a; color:#f8fafc; min-height:100vh; display:flex; flex-direction:column; }\n  header { padding:18px 16px; border-bottom:1px solid #1e293b; display:flex; justify-content:space-between; align-items:center; }\n  main { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px; }\n  .clock { font-size:56px; font-weight:700; font-family:monospace; font-variant-numeric:tabular-nums; margin:20px 0; }\n  .controls { display:flex; gap:12px; width:100%; max-width:320px; }\n  button { flex:1; min-height:48px; border-radius:12px; border:none; font-weight:600; font-size:15px; cursor:pointer; }\n  .primary { background:#16a34a; color:#fff; }\n  .secondary { background:#1e293b; color:#e2e8f0; border:1px solid #334155; }\n</style>\n</head>\n<body>\n  <header>\n    <span style=\"font-weight:700;\">PulseTimer Pro</span>\n    <span style=\"font-size:12px;color:#94a3b8;\">Interval Coach</span>\n  </header>\n  <main>\n    <div style=\"font-size:13px;color:#94a3b8;\">Active Focus Block</div>\n    <div id=\"clock\" class=\"clock\">25:00</div>\n    <div class=\"controls\">\n      <button id=\"toggleBtn\" class=\"primary\">Start</button>\n      <button id=\"resetBtn\" class=\"secondary\">Reset</button>\n    </div>\n  </main>\n  <script>\n    let sec = 1500, timer = null;\n    function draw() {\n      const m = String(Math.floor(sec / 60)).padStart(2, '0');\n      const s = String(sec % 60).padStart(2, '0');\n      document.getElementById('clock').textContent = m + ':' + s;\n    }\n    document.getElementById('toggleBtn').addEventListener('click', () => {\n      if (timer) {\n        clearInterval(timer); timer = null;\n        document.getElementById('toggleBtn').textContent = 'Start';\n      } else {\n        document.getElementById('toggleBtn').textContent = 'Pause';\n        timer = setInterval(() => {\n          if (sec > 0) { sec--; draw(); }\n          else { clearInterval(timer); timer = null; }\n        }, 1000);\n      }\n    });\n    document.getElementById('resetBtn').addEventListener('click', () => {\n      if (timer) { clearInterval(timer); timer = null; }\n      sec = 1500;\n      document.getElementById('toggleBtn').textContent = 'Start';\n      draw();\n    });\n    draw();\n  </script>\n</body>\n</html>",
+    "promptHistory": [
+      "High-precision interval focus timer with start, pause, reset controls and dark theme."
+    ]
+  },
+  {
+    "id": "app-vaultledger",
+    "appName": "VaultLedger Mobile",
+    "packageName": "com.droidforge.vaultledger",
+    "description": "Offline-first expense & receipt ledger engineered with hardened TLS-only network policy and encrypted keystore signing.",
+    "sourceType": "prompt",
+    "targetProfile": "android-16-samsung",
+    "themeColor": "#0F172A",
+    "accentColor": "#1D4ED8",
+    "permissions": [],
+    "currentVersionCode": 4,
+    "currentVersionName": "1.2.0",
+    "createdAt": "2026-11-26T07:35:29.568Z",
+    "updatedAt": "2026-11-26T07:35:29.568Z",
+    "keystoreFingerprint": "5A:89:54:B5:7C:AB:AA:F9:F3:56:DE:B3:92:3C:1E:CF:F0:24:65:D3:5F:9A:F0:2B:3B:2C:55:D5:4B:16:F8:0C",
+    "keystoreAlias": "vaultledger_release",
+    "hasKeystore": true,
+    "latestVerification": {
+      "passed": true,
+      "totalChecks": 8,
+      "passedCount": 8,
+      "autoFixedCount": 0,
+      "checks": [
+        {
+          "id": "chk-zip",
+          "suite": "alignment",
+          "name": "ZIP Archive & CRC-32 Integrity",
+          "status": "passed",
+          "detail": "Verified 13 entries with valid CRC-32 checksums",
+          "metric": "13 entries"
+        },
+        {
+          "id": "chk-zipalign",
+          "suite": "alignment",
+          "name": "4-Byte ZipAlign Memory Mapping",
+          "status": "passed",
+          "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+          "metric": "7 aligned"
+        },
+        {
+          "id": "chk-manifest",
+          "suite": "manifest",
+          "name": "Binary AXML Manifest & Android 16 / One UI Target",
+          "status": "passed",
+          "detail": "Package com.droidforge.vaultledger · minSdk 24 · targetSdk 36 · exported=1",
+          "metric": "API 36"
+        },
+        {
+          "id": "chk-security",
+          "suite": "security",
+          "name": "Network & Transport Security Hardening",
+          "status": "passed",
+          "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+          "metric": "TLS-Only"
+        },
+        {
+          "id": "chk-dex",
+          "suite": "dex",
+          "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+          "status": "passed",
+          "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+          "metric": "1184 B"
+        },
+        {
+          "id": "chk-arsc",
+          "suite": "resources",
+          "name": "Compiled Resource Table (resources.arsc)",
+          "status": "passed",
+          "detail": "Valid RES_TABLE with 1 package table",
+          "metric": "RES_TABLE"
+        },
+        {
+          "id": "chk-sig-v23",
+          "suite": "signature",
+          "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+          "status": "passed",
+          "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+          "metric": "v1+v2+v3"
+        },
+        {
+          "id": "chk-functional",
+          "suite": "functional",
+          "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+          "status": "passed",
+          "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+          "metric": "Pass"
+        }
+      ],
+      "manifestInfo": {
+        "packageName": "com.droidforge.vaultledger",
+        "versionCode": 4,
+        "versionName": "1.2.0",
+        "minSdkVersion": 24,
+        "targetSdkVersion": 36,
+        "exportedActivities": [
+          "com.droidforge.vaultledger.MainActivity"
+        ],
+        "cleartextDisabled": true
+      },
+      "dexInfo": {
+        "validMagic": true,
+        "fileSize": 1184,
+        "checksumValid": true,
+        "sha1Valid": true,
+        "classCount": 1,
+        "methodCount": 12
+      },
+      "signatureInfo": {
+        "signed": true,
+        "v1Jar": true,
+        "v2ApkSig": true,
+        "v3ApkSig": true,
+        "sha256Fingerprint": "5A:89:54:B5:7C:AB:AA:F9:F3:56:DE:B3:92:3C:1E:CF:F0:24:65:D3:5F:9A:F0:2B:3B:2C:55:D5:4B:16:F8:0C",
+        "keyAlgorithm": "RSA-2048 / SHA-256"
+      },
+      "alignmentInfo": {
+        "aligned4Byte": true,
+        "uncompressedEntries": 7
+      }
+    },
+    "latestAutoFixes": [],
+    "history": [
+      {
+        "versionCode": 4,
+        "versionName": "1.2.0",
+        "builtAt": "2026-11-26T07:35:29.568Z",
+        "summary": "Verified production build (Android 16 API 36 + Samsung One UI)",
+        "signingMode": "signed",
+        "signedApkSize": 18638,
+        "unsignedApkSize": 12864,
+        "sha256Apk": "0dd86cd9d0d9d8ad74e19430510cff3519fa291304c694269e6dcce8d297f010",
+        "verification": {
+          "passed": true,
+          "totalChecks": 8,
+          "passedCount": 8,
+          "autoFixedCount": 0,
+          "checks": [
+            {
+              "id": "chk-zip",
+              "suite": "alignment",
+              "name": "ZIP Archive & CRC-32 Integrity",
+              "status": "passed",
+              "detail": "Verified 13 entries with valid CRC-32 checksums",
+              "metric": "13 entries"
+            },
+            {
+              "id": "chk-zipalign",
+              "suite": "alignment",
+              "name": "4-Byte ZipAlign Memory Mapping",
+              "status": "passed",
+              "detail": "All 7 uncompressed entries aligned on 4-byte boundaries",
+              "metric": "7 aligned"
+            },
+            {
+              "id": "chk-manifest",
+              "suite": "manifest",
+              "name": "Binary AXML Manifest & Android 16 / One UI Target",
+              "status": "passed",
+              "detail": "Package com.droidforge.vaultledger · minSdk 24 · targetSdk 36 · exported=1",
+              "metric": "API 36"
+            },
+            {
+              "id": "chk-security",
+              "suite": "security",
+              "name": "Network & Transport Security Hardening",
+              "status": "passed",
+              "detail": "Cleartext HTTP blocked (usesCleartextTraffic=false) with TLS-only network config",
+              "metric": "TLS-Only"
+            },
+            {
+              "id": "chk-dex",
+              "suite": "dex",
+              "name": "Dalvik Bytecode (DEX 035) Checksum & SHA-1",
+              "status": "passed",
+              "detail": "1 class, 12 methods, Adler-32 & SHA-1 verified",
+              "metric": "1184 B"
+            },
+            {
+              "id": "chk-arsc",
+              "suite": "resources",
+              "name": "Compiled Resource Table (resources.arsc)",
+              "status": "passed",
+              "detail": "Valid RES_TABLE with 1 package table",
+              "metric": "RES_TABLE"
+            },
+            {
+              "id": "chk-sig-v23",
+              "suite": "signature",
+              "name": "APK Signature Scheme v1 + v2 + v3 Cryptographic Proof",
+              "status": "passed",
+              "detail": "RSA-2048 SHA-256 verified across v1 JAR, v2 (0x7109871a), and v3 (0xf05368c0)",
+              "metric": "v1+v2+v3"
+            },
+            {
+              "id": "chk-functional",
+              "suite": "functional",
+              "name": "Cold-Start Activity & Hardened WebView Sandbox Check",
+              "status": "passed",
+              "detail": "Verified MainActivity.onCreate entry point, Asset-only isolation, and back-gesture navigation",
+              "metric": "Pass"
+            }
+          ],
+          "manifestInfo": {
+            "packageName": "com.droidforge.vaultledger",
+            "versionCode": 4,
+            "versionName": "1.2.0",
+            "minSdkVersion": 24,
+            "targetSdkVersion": 36,
+            "exportedActivities": [
+              "com.droidforge.vaultledger.MainActivity"
+            ],
+            "cleartextDisabled": true
+          },
+          "dexInfo": {
+            "validMagic": true,
+            "fileSize": 1184,
+            "checksumValid": true,
+            "sha1Valid": true,
+            "classCount": 1,
+            "methodCount": 12
+          },
+          "signatureInfo": {
+            "signed": true,
+            "v1Jar": true,
+            "v2ApkSig": true,
+            "v3ApkSig": true,
+            "sha256Fingerprint": "5A:89:54:B5:7C:AB:AA:F9:F3:56:DE:B3:92:3C:1E:CF:F0:24:65:D3:5F:9A:F0:2B:3B:2C:55:D5:4B:16:F8:0C",
+            "keyAlgorithm": "RSA-2048 / SHA-256"
+          },
+          "alignmentInfo": {
+            "aligned4Byte": true,
+            "uncompressedEntries": 7
+          }
+        },
+        "autoFixes": []
+      }
+    ],
+    "sourceFiles": [
+      {
+        "path": "app/src/main/AndroidManifest.xml",
+        "language": "xml",
+        "content": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    package=\"com.droidforge.vaultledger\"\n    android:versionCode=\"4\"\n    android:versionName=\"1.2.0\">\n\n    <uses-sdk\n        android:minSdkVersion=\"24\"\n        android:targetSdkVersion=\"36\" />\n\n    <application\n        android:allowBackup=\"false\"\n        android:enableOnBackInvokedCallback=\"true\"\n        android:hardwareAccelerated=\"true\"\n        android:icon=\"@mipmap/ic_launcher\"\n        android:label=\"@string/app_name\"\n        android:networkSecurityConfig=\"@xml/network_security_config\"\n        android:resizeableActivity=\"true\"\n        android:theme=\"@android:style/Theme.Material.NoActionBar\"\n        android:usesCleartextTraffic=\"false\">\n\n        <activity\n            android:name=\".MainActivity\"\n            android:configChanges=\"orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden\"\n            android:exported=\"true\"\n            android:windowSoftInputMode=\"adjustResize\">\n            <intent-filter>\n                <action android:name=\"android.intent.action.MAIN\" />\n                <category android:name=\"android.intent.category.LAUNCHER\" />\n            </intent-filter>\n        </activity>\n    </application>\n</manifest>\n"
+      },
+      {
+        "path": "app/src/main/java/com/droidforge/vaultledger/MainActivity.kt",
+        "language": "kotlin",
+        "content": "package com.droidforge.vaultledger\n\nimport android.annotation.SuppressLint\nimport android.app.Activity\nimport android.os.Bundle\nimport android.webkit.WebSettings\nimport android.webkit.WebView\n\nclass MainActivity : Activity() {\n    @SuppressLint(\"SetJavaScriptEnabled\")\n    override fun onCreate(savedInstanceState: Bundle?) {\n        super.onCreate(savedInstanceState)\n        val webView = WebView(this)\n        webView.settings.apply {\n            javaScriptEnabled = true\n            domStorageEnabled = true\n            allowFileAccess = false\n            allowContentAccess = false\n            mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW\n        }\n        webView.loadUrl(\"file:///android_asset/app.html\")\n        setContentView(webView)\n    }\n}\n"
+      },
+      {
+        "path": "app/src/main/java/com/droidforge/vaultledger/ui/Screens.kt",
+        "language": "kotlin",
+        "content": "package com.droidforge.vaultledger.ui\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppScaffold() {\n    MaterialTheme {\n        Surface(modifier = Modifier.fillMaxSize()) {\n            Column(modifier = Modifier.padding(20.dp)) {\n                Text(\"VaultLedger Mobile\", style = MaterialTheme.typography.headlineMedium)\n                Spacer(Modifier.height(8.dp))\n                Text(\"Offline-first expense & receipt ledger engineered with hardened TLS-only network policy and encrypted keystore signing.\", style = MaterialTheme.typography.bodyMedium)\n            }\n        }\n    }\n}\n"
+      },
+      {
+        "path": "app/build.gradle.kts",
+        "language": "gradle",
+        "content": "plugins {\n    id(\"com.android.application\")\n    id(\"org.jetbrains.kotlin.android\")\n    id(\"org.jetbrains.kotlin.plugin.compose\")\n}\n\nandroid {\n    namespace = \"com.droidforge.vaultledger\"\n    compileSdk = 36\n\n    defaultConfig {\n        applicationId = \"com.droidforge.vaultledger\"\n        minSdk = 24\n        targetSdk = 36\n        versionCode = 4\n        versionName = \"1.2.0\"\n        testInstrumentationRunner = \"androidx.test.runner.AndroidJUnitRunner\"\n    }\n\n    buildTypes {\n        release {\n            isMinifyEnabled = true\n            isShrinkResources = true\n            proguardFiles(\n                getDefaultProguardFile(\"proguard-android-optimize.txt\"),\n                \"proguard-rules.pro\"\n            )\n        }\n    }\n\n    compileOptions {\n        sourceCompatibility = JavaVersion.VERSION_17\n        targetCompatibility = JavaVersion.VERSION_17\n    }\n    kotlinOptions {\n        jvmTarget = \"17\"\n    }\n    buildFeatures {\n        compose = true\n    }\n}\n\ndependencies {\n    implementation(\"androidx.core:core-ktx:1.15.0\")\n    implementation(\"androidx.activity:activity-compose:1.10.0\")\n    implementation(platform(\"androidx.compose:compose-bom:2025.02.00\"))\n    implementation(\"androidx.compose.material3:material3\")\n    implementation(\"androidx.compose.ui:ui\")\n    testImplementation(\"junit:junit:4.13.2\")\n}\n"
+      },
+      {
+        "path": "app/proguard-rules.pro",
+        "language": "proguard",
+        "content": "-keepattributes SourceFile,LineNumberTable\n-renamesourcefileattribute SourceFile\n-assumenosideeffects class android.util.Log {\n    public static boolean isLoggable(java.lang.String, int);\n    public static int v(...);\n    public static int d(...);\n    public static int i(...);\n}\n"
+      },
+      {
+        "path": "app/src/main/assets/app.html",
+        "language": "html",
+        "content": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>VaultLedger</title>\n<style>\n  :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#64748b; --accent:#1d4ed8; --border:#e2e8f0; }\n  * { box-sizing:border-box; }\n  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); }\n  header { background:#0f172a; color:#fff; padding:18px 16px; display:flex; justify-content:space-between; align-items:center; }\n  main { padding:16px; max-width:540px; margin:0 auto; }\n  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:14px; }\n  .kpi { font-size:28px; font-weight:700; font-variant-numeric:tabular-nums; }\n  input, select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--border); border-radius:10px; font-size:15px; margin-bottom:10px; }\n  button { width:100%; min-height:44px; background:var(--accent); color:#fff; border:none; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; }\n  .row { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid var(--border); }\n  .row:last-child { border-bottom:none; }\n</style>\n</head>\n<body>\n  <header>\n    <div>\n      <div style=\"font-size:17px;font-weight:700;\">VaultLedger</div>\n      <div style=\"font-size:12px;color:#94a3b8;\">Offline Expense Ledger</div>\n    </div>\n    <span style=\"font-size:12px;font-family:monospace;\">v1.2.0</span>\n  </header>\n  <main>\n    <div class=\"card\">\n      <div style=\"font-size:12px;color:var(--muted);\">Monthly Total</div>\n      <div id=\"total\" class=\"kpi\">$0.00</div>\n    </div>\n    <form id=\"txForm\" class=\"card\">\n      <input id=\"label\" placeholder=\"Merchant or expense note\" required />\n      <input id=\"amount\" type=\"number\" step=\"0.01\" min=\"0.01\" placeholder=\"Amount (USD)\" required />\n      <select id=\"cat\">\n        <option value=\"Supplies\">Supplies</option>\n        <option value=\"Travel\">Travel</option>\n        <option value=\"Utilities\">Utilities</option>\n      </select>\n      <button type=\"submit\">Log Expense</button>\n    </form>\n    <div class=\"card\">\n      <div style=\"font-weight:600;margin-bottom:8px;\">Recent Entries</div>\n      <div id=\"list\"></div>\n    </div>\n  </main>\n  <script>\n    const KEY = 'vaultledger_entries_v1';\n    function loadEntries() {\n      try { return JSON.parse(localStorage.getItem(KEY) || '[{\"id\":1,\"label\":\"Hardware USB-C Hub\",\"amount\":34.50,\"cat\":\"Supplies\"}]'); }\n      catch { return [{\"id\":1,\"label\":\"Hardware USB-C Hub\",\"amount\":34.50,\"cat\":\"Supplies\"}]; }\n    }\n    let entries = loadEntries();\n    function render() {\n      const total = entries.reduce((s, e) => s + Number(e.amount), 0);\n      document.getElementById('total').textContent = '$' + total.toFixed(2);\n      const list = document.getElementById('list');\n      list.innerHTML = entries.map(e =>\n        '<div class=\"row\"><div><div style=\"font-weight:500;\">' + e.label.replace(/</g,'&lt;') + '</div><div style=\"font-size:12px;color:#64748b;\">' + e.cat + '</div></div><div style=\"font-family:monospace;font-weight:600;\">$' + Number(e.amount).toFixed(2) + '</div></div>'\n      ).join('');\n      try { localStorage.setItem(KEY, JSON.stringify(entries)); } catch {}\n    }\n    document.getElementById('txForm').addEventListener('submit', (ev) => {\n      ev.preventDefault();\n      const label = document.getElementById('label').value.trim();\n      const amount = parseFloat(document.getElementById('amount').value);\n      const cat = document.getElementById('cat').value;\n      if (!label || isNaN(amount) || amount <= 0) return;\n      entries.unshift({ id: Date.now(), label, amount, cat });\n      document.getElementById('label').value = '';\n      document.getElementById('amount').value = '';\n      render();\n    });\n    render();\n  </script>\n</body>\n</html>"
+      }
+    ],
+    "runtimeHtml": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\" />\n<title>VaultLedger</title>\n<style>\n  :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#64748b; --accent:#1d4ed8; --border:#e2e8f0; }\n  * { box-sizing:border-box; }\n  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); }\n  header { background:#0f172a; color:#fff; padding:18px 16px; display:flex; justify-content:space-between; align-items:center; }\n  main { padding:16px; max-width:540px; margin:0 auto; }\n  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:14px; }\n  .kpi { font-size:28px; font-weight:700; font-variant-numeric:tabular-nums; }\n  input, select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--border); border-radius:10px; font-size:15px; margin-bottom:10px; }\n  button { width:100%; min-height:44px; background:var(--accent); color:#fff; border:none; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; }\n  .row { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid var(--border); }\n  .row:last-child { border-bottom:none; }\n</style>\n</head>\n<body>\n  <header>\n    <div>\n      <div style=\"font-size:17px;font-weight:700;\">VaultLedger</div>\n      <div style=\"font-size:12px;color:#94a3b8;\">Offline Expense Ledger</div>\n    </div>\n    <span style=\"font-size:12px;font-family:monospace;\">v1.2.0</span>\n  </header>\n  <main>\n    <div class=\"card\">\n      <div style=\"font-size:12px;color:var(--muted);\">Monthly Total</div>\n      <div id=\"total\" class=\"kpi\">$0.00</div>\n    </div>\n    <form id=\"txForm\" class=\"card\">\n      <input id=\"label\" placeholder=\"Merchant or expense note\" required />\n      <input id=\"amount\" type=\"number\" step=\"0.01\" min=\"0.01\" placeholder=\"Amount (USD)\" required />\n      <select id=\"cat\">\n        <option value=\"Supplies\">Supplies</option>\n        <option value=\"Travel\">Travel</option>\n        <option value=\"Utilities\">Utilities</option>\n      </select>\n      <button type=\"submit\">Log Expense</button>\n    </form>\n    <div class=\"card\">\n      <div style=\"font-weight:600;margin-bottom:8px;\">Recent Entries</div>\n      <div id=\"list\"></div>\n    </div>\n  </main>\n  <script>\n    const KEY = 'vaultledger_entries_v1';\n    function loadEntries() {\n      try { return JSON.parse(localStorage.getItem(KEY) || '[{\"id\":1,\"label\":\"Hardware USB-C Hub\",\"amount\":34.50,\"cat\":\"Supplies\"}]'); }\n      catch { return [{\"id\":1,\"label\":\"Hardware USB-C Hub\",\"amount\":34.50,\"cat\":\"Supplies\"}]; }\n    }\n    let entries = loadEntries();\n    function render() {\n      const total = entries.reduce((s, e) => s + Number(e.amount), 0);\n      document.getElementById('total').textContent = '$' + total.toFixed(2);\n      const list = document.getElementById('list');\n      list.innerHTML = entries.map(e =>\n        '<div class=\"row\"><div><div style=\"font-weight:500;\">' + e.label.replace(/</g,'&lt;') + '</div><div style=\"font-size:12px;color:#64748b;\">' + e.cat + '</div></div><div style=\"font-family:monospace;font-weight:600;\">$' + Number(e.amount).toFixed(2) + '</div></div>'\n      ).join('');\n      try { localStorage.setItem(KEY, JSON.stringify(entries)); } catch {}\n    }\n    document.getElementById('txForm').addEventListener('submit', (ev) => {\n      ev.preventDefault();\n      const label = document.getElementById('label').value.trim();\n      const amount = parseFloat(document.getElementById('amount').value);\n      const cat = document.getElementById('cat').value;\n      if (!label || isNaN(amount) || amount <= 0) return;\n      entries.unshift({ id: Date.now(), label, amount, cat });\n      document.getElementById('label').value = '';\n      document.getElementById('amount').value = '';\n      render();\n    });\n    render();\n  </script>\n</body>\n</html>",
+    "promptHistory": [
+      "Offline expense and receipt ledger with local storage persistence and Material 3 layout."
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - button "DroidForge Studio" [ref=e6]
+      - navigation "Top navigation" [ref=e7]:
+        - button "Build Studio" [ref=e8] [cursor=pointer]
+        - button "Built Apps (4)" [ref=e59] [cursor=pointer]
+        - button "QA & Inspector" [ref=e10] [cursor=pointer]
+        - button "Settings & APK" [ref=e11] [cursor=pointer]
+      - button "New Android App" [ref=e13] [cursor=pointer]
+  - generic [ref=e17]:
+    - complementary [ref=e18]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: DF
+        - generic [ref=e22]:
+          - generic [ref=e23]: DroidForge Studio
+          - generic [ref=e24]: Native Android APK Suite
+      - navigation "Primary navigation" [ref=e25]:
+        - button "Build Studio" [ref=e26]
+        - button "Built Apps 4" [ref=e60]:
+          - generic [ref=e34]: Built Apps
+          - generic [ref=e40]: "4"
+        - button "QA & Inspector" [ref=e41]
+        - button "Settings & APK" [ref=e47]
+      - generic [ref=e53]:
+        - generic [ref=e54]: Target Compatibility
+        - generic [ref=e55]: Android 7.0 – 16 (API 36)
+        - generic [ref=e56]: Samsung One UI · DeX · Fold
+    - main [ref=e57]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - heading "Native Android APK Builder" [level=1] [ref=e63]
+          - paragraph [ref=e64]: Assemble spec-compliant Android APKs from ZIP archives or prompt specifications. Outputs verified APKs for Android 16, Samsung One UI, and future releases with zero jank.
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - button "Prompt to Native APK" [ref=e67] [cursor=pointer]
+            - button "Upload ZIP Archive" [ref=e72] [cursor=pointer]
+          - generic [ref=e77]:
+            - button "Deep Quality & Full Verification" [ref=e78] [cursor=pointer]
+            - button "Turbo Mode" [ref=e83] [cursor=pointer]
+        - generic [ref=e87]:
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - generic [ref=e90]: Application Specification
+              - paragraph [ref=e91]: Describe the screens, workflow, data fields, and functionality to generate.
+              - textbox "Application Specification" [ref=e92]:
+                - /placeholder: Describe your Android application in detail...
+                - text: "Build an offline-first Field Inspection and Site Audit Logger for industrial engineers. Features: custom checklist items with Pass/Fail/Flag status, severity ratings, notes with timestamp, local storage persistence, summary metrics dashboard, and one-tap report export. Clean dark slate industrial theme with high-contrast buttons."
+            - generic [ref=e93]:
+              - generic [ref=e94]: Quick Start Blueprints
+              - generic [ref=e95]:
+                - button "Field Inspection & Audit Logger Offline checklist with photo annotations, GPS tags, timestamped notes, and JSON export." [ref=e96] [cursor=pointer]:
+                  - generic [ref=e97]: Field Inspection & Audit Logger
+                  - generic [ref=e98]: Offline checklist with photo annotations, GPS tags, timestamped notes, and JSON export.
+                - button "Hardware Sensor & Telemetry Monitor Simulated IoT telemetry gauge, battery cycle counter, and vibration alert monitor." [ref=e99] [cursor=pointer]:
+                  - generic [ref=e100]: Hardware Sensor & Telemetry Monitor
+                  - generic [ref=e101]: Simulated IoT telemetry gauge, battery cycle counter, and vibration alert monitor.
+                - button "Secure Local Inventory Ledger SKU barcode/tag tracker, quantity adjustments, reorder alerts, and category filtering." [ref=e102] [cursor=pointer]:
+                  - generic [ref=e103]: Secure Local Inventory Ledger
+                  - generic [ref=e104]: SKU barcode/tag tracker, quantity adjustments, reorder alerts, and category filtering.
+                - button "Encrypted Daily Memo & Task Vault Pin-protected local markdown notes, priority tags, search, and completion tracker." [ref=e105] [cursor=pointer]:
+                  - generic [ref=e106]: Encrypted Daily Memo & Task Vault
+                  - generic [ref=e107]: Pin-protected local markdown notes, priority tags, search, and completion tracker.
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - generic [ref=e110]: App Name (Optional)
+              - textbox "App Name (Optional)" [ref=e111]:
+                - /placeholder: e.g. FieldNotes Pro
+            - generic [ref=e112]:
+              - generic [ref=e113]: Package Name (Optional)
+              - textbox "Package Name (Optional)" [ref=e114]:
+                - /placeholder: e.g. com.company.app
+            - generic [ref=e115]:
+              - generic [ref=e116]: Target Compatibility
+              - combobox "Target Compatibility" [ref=e117]:
+                - option "Android 16 (API 36) · Samsung One UI" [selected]
+                - option "Android 15 (API 35) · Universal"
+                - option "Android 14 (API 34) · Enterprise"
+            - generic [ref=e118]:
+              - generic [ref=e119]: Signing Standard
+              - combobox "Signing Standard" [ref=e120]:
+                - option "Signed (v1 + v2 + v3 Keystore)" [selected]
+                - option "Unsigned (Pre-Sign Archive)"
+          - button "Build Native APK (Deep QA)" [ref=e122] [cursor=pointer]

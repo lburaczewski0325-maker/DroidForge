@@ -1,0 +1,6 @@
+{
+  "name": "DroidForge Studio",
+  "description": "Native Android APK builder, ZIP-to-APK binary assembler, automated security & QA verifier, and signed keystore deployment console for Android 16 and Samsung One UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
